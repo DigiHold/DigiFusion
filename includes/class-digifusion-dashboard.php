@@ -32,13 +32,13 @@ class DigiFusion_Dashboard {
 			'name' => 'DigiBlocks',
 			'slug' => 'digiblocks/digiblocks.php',
 			'repo_slug' => 'digiblocks',
-			'learn_more_url' => 'https://digihold.click/digiblocks-site',
+			'learn_more_url' => 'https://digihold.me/wordpress-gutenberg-blocks/',
 		),
 		'digicommerce' => array(
 			'name' => 'DigiCommerce',
 			'slug' => 'digicommerce/digicommerce.php',
 			'repo_slug' => 'digicommerce',
-			'learn_more_url' => 'https://digihold.click/store-digicommerce',
+			'learn_more_url' => 'https://digihold.me/wordpress-ecommerce-plugin/',
 		),
 	);
 

@@ -102,7 +102,7 @@ class DigiFusion_Customizer {
 					'title' => esc_html__( '🚀 Build Your Entire Website with DigiFusion Pro', 'digifusion' ),
 					'description' => esc_html__( 'Create and customize every part of your site - headers, footers, pages, and templates with our powerful site builder.', 'digifusion' ),
 					'button_text' => esc_html__( 'Upgrade Now', 'digifusion' ),
-					'button_url' => 'https://digifusion.me/pricing/?utm_source=digifusion-customize&utm_campaign=gopro&utm_medium=wp-dash',
+					'button_url' => 'https://digihold.me/pricing/?utm_source=digifusion-customize&utm_campaign=gopro&utm_medium=wp-dash',
 					'priority' => 999999,
 				)
 			)

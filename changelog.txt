@@ -1,5 +1,9 @@
 *** DigiFusion Changelog ***
 
+v1.1.2
+- Updated: Links to the docs, support and Pro pages now point to digihold.me
+- Updated: Tested with WordPress 7.1 and marked as compatible
+
 v1.1.1
 - Better description
 

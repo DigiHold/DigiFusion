@@ -20,7 +20,7 @@ $is_pro_active = defined( 'DIGIFUSION_PRO_VERSION' ) || class_exists( 'DigiFusio
 if ( $is_pro_active && digifusion_pro_has_access() ) :
 		$builder = admin_url( 'post-new.php?post_type=digi_builder' );
 	else :
-		$builder = 'https://digihold.click/digifusion-pro';
+		$builder = 'https://digihold.me/pricing/';
 endif;
 ?>
 <div class="digifusion-admin-wrap">
@@ -182,7 +182,7 @@ endif;
 							<div class="digifusion-resource-content">
 								<p><?php esc_html_e( 'Step-by-step guides to help you get the most out of DigiFusion.', 'digifusion' ); ?></p>
 								<div class="digifusion-link-wrapper">
-									<a href="https://digihold.click/digifusion-docs" target="_blank" class="digifusion-link">
+									<a href="https://digihold.me/docs/digifusion/" target="_blank" class="digifusion-link">
 										<span><?php esc_html_e( 'View Documentation', 'digifusion' ); ?></span>
 										<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="1em" height="1em"><path d="M505 273c9.4-9.4 9.4-24.6 0-33.9L369 103c-9.4-9.4-24.6-9.4-33.9 0s-9.4 24.6 0 33.9l95 95L24 232c-13.3 0-24 10.7-24 24s10.7 24 24 24l406.1 0-95 95c-9.4 9.4-9.4 24.6 0 33.9s24.6 9.4 33.9 0L505 273z"/></svg>
 									</a>
@@ -200,7 +200,7 @@ endif;
 							<div class="digifusion-resource-content">
 								<p><?php esc_html_e( 'Get help from our dedicated team whenever you face an issue.', 'digifusion' ); ?></p>
 								<div class="digifusion-link-wrapper">
-									<a href="https://digihold.click/digifusion-support" target="_blank" class="digifusion-link">
+									<a href="https://digihold.me/contact/" target="_blank" class="digifusion-link">
 										<span><?php esc_html_e( 'Get Support', 'digifusion' ); ?></span>
 										<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="1em" height="1em"><path d="M505 273c9.4-9.4 9.4-24.6 0-33.9L369 103c-9.4-9.4-24.6-9.4-33.9 0s-9.4 24.6 0 33.9l95 95L24 232c-13.3 0-24 10.7-24 24s10.7 24 24 24l406.1 0-95 95c-9.4 9.4-9.4 24.6 0 33.9s24.6 9.4 33.9 0L505 273z"/></svg>
 									</a>
@@ -218,7 +218,7 @@ endif;
 							<div class="digifusion-resource-content">
 								<p><?php esc_html_e( 'Connect with other users and developers to share ideas and solutions.', 'digifusion' ); ?></p>
 								<div class="digifusion-link-wrapper">
-									<a href="https://digihold.click/digifusion-fb" target="_blank" class="digifusion-link">
+									<a href="https://www.facebook.com/groups/digihold" target="_blank" class="digifusion-link">
 										<span><?php esc_html_e( 'Connect with Us', 'digifusion' ); ?></span>
 										<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="1em" height="1em"><path d="M505 273c9.4-9.4 9.4-24.6 0-33.9L369 103c-9.4-9.4-24.6-9.4-33.9 0s-9.4 24.6 0 33.9l95 95L24 232c-13.3 0-24 10.7-24 24s10.7 24 24 24l406.1 0-95 95c-9.4 9.4-9.4 24.6 0 33.9s24.6 9.4 33.9 0L505 273z"/></svg>
 									</a>
@@ -236,7 +236,7 @@ endif;
 							<div class="digifusion-resource-content">
 								<p><?php esc_html_e( 'Enjoying DigiFusion? Show your support by leaving a review.', 'digifusion' ); ?></p>
 								<div class="digifusion-link-wrapper">
-									<a href="https://digihold.click/digifusion-reviews" target="_blank" class="digifusion-link">
+									<a href="https://wordpress.org/support/theme/digifusion/reviews/#new-post" target="_blank" class="digifusion-link">
 										<span><?php esc_html_e( 'Leave a Review', 'digifusion' ); ?></span>
 										<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="1em" height="1em"><path d="M505 273c9.4-9.4 9.4-24.6 0-33.9L369 103c-9.4-9.4-24.6-9.4-33.9 0s-9.4 24.6 0 33.9l95 95L24 232c-13.3 0-24 10.7-24 24s10.7 24 24 24l406.1 0-95 95c-9.4 9.4-9.4 24.6 0 33.9s24.6 9.4 33.9 0L505 273z"/></svg>
 									</a>
@@ -323,7 +323,7 @@ endif;
 									</li>
 								</ul>
 								<div class="digifusion-link-wrapper">
-									<a href="https://digihold.click/digifusion-pro" target="_blank" rel="noopener noreferrer" class="digifusion-button digifusion-pro-button">
+									<a href="https://digihold.me/pricing/" target="_blank" rel="noopener noreferrer" class="digifusion-button digifusion-pro-button">
 										<span><?php esc_html_e( 'Get DigiFusion Pro', 'digifusion' ); ?></span>
 										<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="1em" height="1em"><path d="M505 273c9.4-9.4 9.4-24.6 0-33.9L369 103c-9.4-9.4-24.6-9.4-33.9 0s-9.4 24.6 0 33.9l95 95L24 232c-13.3 0-24 10.7-24 24s10.7 24 24 24l406.1 0-95 95c-9.4 9.4-9.4 24.6 0 33.9s24.6 9.4 33.9 0L505 273z"/></svg>
 									</a>

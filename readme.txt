@@ -3,9 +3,9 @@
 Contributors: digihold
 Tags: custom-header, custom-background, custom-menu, featured-images, threaded-comments, translation-ready, blog, e-commerce, entertainment, portfolio, one-column, two-columns, left-sidebar, right-sidebar, custom-colors, custom-logo, editor-style, rtl-language-support, full-width-template, theme-options, block-styles, wide-blocks
 Requires at least: 6.0
-Tested up to: 6.8
+Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.0.9
+Stable tag: 1.1.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
