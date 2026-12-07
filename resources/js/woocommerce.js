@@ -1,3 +1,10 @@
+// Text from the cart (product names, links) goes into markup escaped.
+function escapeHtml(value) {
+    return String(value == null ? '' : value).replace(/[&<>"']/g, function(c) {
+        return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+    });
+}
+
 /**
  * DigiFusion Cart Icon JavaScript - Enhanced Mobile Support
  * 
@@ -141,18 +148,18 @@ document.addEventListener('DOMContentLoaded', function() {
             if (items && items.length > 0) {
                 items.forEach(function(item) {
                     itemsHTML += 
-                        '<div class="digifusion-mini-cart-item" data-cart-item-key="' + item.key + '">' +
+                        '<div class="digifusion-mini-cart-item" data-cart-item-key="' + escapeHtml(item.key) + '">' +
                         '<div class="digifusion-mini-cart-item-image">' +
-                        (item.image ? '<img src="' + item.image + '" alt="' + item.name + '">' : '') +
+                        (item.image ? '<img src="' + escapeHtml(item.image) + '" alt="' + escapeHtml(item.name) + '">' : '') +
                         '</div>' +
                         '<div class="digifusion-mini-cart-item-details">' +
                         '<div class="digifusion-mini-cart-item-name">' + 
-                        (item.permalink ? '<a href="' + item.permalink + '">' + item.name + '</a>' : item.name) +
+                        (item.permalink ? '<a href="' + escapeHtml(item.permalink) + '">' + escapeHtml(item.name) + '</a>' : escapeHtml(item.name)) +
                         '</div>' +
                         '<div class="digifusion-mini-cart-item-price">' + item.price_html + '</div>' +
                         '</div>' +
-                        '<input type="number" class="digifusion-mini-cart-item-quantity" value="' + item.quantity + '" min="0" data-cart-item-key="' + item.key + '" aria-label="' + digifusionCartData.strings.quantity + '">' +
-                        '<button class="digifusion-mini-cart-item-remove" data-cart-item-key="' + item.key + '" title="' + digifusionCartData.strings.remove_item + '" aria-label="' + digifusionCartData.strings.remove_item + '">&times;</button>' +
+                        '<input type="number" class="digifusion-mini-cart-item-quantity" value="' + parseInt(item.quantity, 10) + '" min="0" data-cart-item-key="' + escapeHtml(item.key) + '" aria-label="' + digifusionCartData.strings.quantity + '">' +
+                        '<button class="digifusion-mini-cart-item-remove" data-cart-item-key="' + escapeHtml(item.key) + '" title="' + escapeHtml(digifusionCartData.strings.remove_item) + '" aria-label="' + escapeHtml(digifusionCartData.strings.remove_item) + '">&times;</button>' +
                         '</div>';
                 });
             } else {
@@ -543,18 +550,18 @@ document.addEventListener('DOMContentLoaded', function() {
                                 if (itemsData.data.items && itemsData.data.items.length > 0) {
                                     itemsData.data.items.forEach(function(item) {
                                         itemsHTML += 
-                                            '<div class="digifusion-mini-cart-item" data-cart-item-key="' + item.key + '">' +
+                                            '<div class="digifusion-mini-cart-item" data-cart-item-key="' + escapeHtml(item.key) + '">' +
                                             '<div class="digifusion-mini-cart-item-image">' +
-                                            (item.image ? '<img src="' + item.image + '" alt="' + item.name + '">' : '') +
+                                            (item.image ? '<img src="' + escapeHtml(item.image) + '" alt="' + escapeHtml(item.name) + '">' : '') +
                                             '</div>' +
                                             '<div class="digifusion-mini-cart-item-details">' +
                                             '<div class="digifusion-mini-cart-item-name">' + 
-                                            (item.permalink ? '<a href="' + item.permalink + '">' + item.name + '</a>' : item.name) +
+                                            (item.permalink ? '<a href="' + escapeHtml(item.permalink) + '">' + escapeHtml(item.name) + '</a>' : escapeHtml(item.name)) +
                                             '</div>' +
                                             '<div class="digifusion-mini-cart-item-price">' + item.price_html + '</div>' +
                                             '</div>' +
-                                            '<input type="number" class="digifusion-mini-cart-item-quantity" value="' + item.quantity + '" min="0" data-cart-item-key="' + item.key + '" aria-label="' + digifusionCartData.strings.quantity + '">' +
-                                            '<button class="digifusion-mini-cart-item-remove" data-cart-item-key="' + item.key + '" title="' + digifusionCartData.strings.remove_item + '" aria-label="' + digifusionCartData.strings.remove_item + '">&times;</button>' +
+                                            '<input type="number" class="digifusion-mini-cart-item-quantity" value="' + parseInt(item.quantity, 10) + '" min="0" data-cart-item-key="' + escapeHtml(item.key) + '" aria-label="' + digifusionCartData.strings.quantity + '">' +
+                                            '<button class="digifusion-mini-cart-item-remove" data-cart-item-key="' + escapeHtml(item.key) + '" title="' + escapeHtml(digifusionCartData.strings.remove_item) + '" aria-label="' + escapeHtml(digifusionCartData.strings.remove_item) + '">&times;</button>' +
                                             '</div>';
                                     });
                                 } else {

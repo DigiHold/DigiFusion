@@ -1,227 +1,131 @@
-/**
- * DigiFusion Dashboard JavaScript
- */
+// Screens of DigiFusion: install or activate a recommended plugin, the bar that saves, secrets shown on demand.
+(function () {
+	'use strict';
 
-(function() {
-    'use strict';
+	const vars = window.digifusionVars || { strings: {} };
 
-    // Wait for DOM to be ready
-    document.addEventListener('DOMContentLoaded', function() {
+	const post = (action, plugin) => {
+		const body = new FormData();
+		body.append('action', action);
+		body.append('plugin', plugin);
+		body.append('nonce', vars.nonce);
+		return fetch(vars.ajax_url, { method: 'POST', body, credentials: 'same-origin' }).then((response) => response.json());
+	};
 
-        /**
-         * Handle plugin action buttons
-         */
-        document.addEventListener('click', function(e) {
-            if (e.target.closest('.digifusion-plugin-action')) {
-                e.preventDefault();
+	// Install or activate: the row shows the new state, a failure shows its reason under the list.
+	const initPlugins = () => {
+		document.addEventListener('click', (event) => {
+			const button = event.target.closest('[data-plugin-action]');
+			if (!button) {
+				return;
+			}
+			const row = button.closest('li');
+			const state = row.querySelector('[data-plugin-state]');
+			const message = button.closest('section').querySelector('[data-plugin-message]');
+			const install = 'install' === button.dataset.pluginAction;
+			const label = button.textContent;
 
-                const button = e.target.closest('.digifusion-plugin-action');
-                const plugin = button.dataset.plugin;
-                const action = button.dataset.action;
-                
-                // Don't process if it's a learn more button (has URL)
-                if (button.dataset.url) {
-                    window.open(button.dataset.url, '_blank');
-                    return;
-                }
+			button.disabled = true;
+			button.textContent = install ? vars.strings.installing : vars.strings.activating;
+			message.hidden = true;
 
-                // Disable button and show loading state
-                button.disabled = true;
-                const spanElement = button.querySelector('span');
-                const originalText = spanElement.textContent;
-                
-                if (action === 'install') {
-                    spanElement.textContent = digifusionVars.strings.installing;
-                    installPlugin(plugin, button, originalText);
-                } else if (action === 'activate') {
-                    spanElement.textContent = digifusionVars.strings.activating;
-                    activatePlugin(plugin, button, originalText);
-                }
-            }
-        });
+			post(install ? 'digifusion_install_plugin' : 'digifusion_activate_plugin', button.dataset.plugin)
+				.then((result) => {
+					if (!result.success) {
+						throw new Error(typeof result.data === 'string' ? result.data : vars.strings.error);
+					}
+					state.textContent = vars.strings.active;
+					button.remove();
+				})
+				.catch((error) => {
+					message.textContent = error.message || vars.strings.error;
+					message.hidden = false;
+					button.disabled = false;
+					button.textContent = label;
+				});
+		});
+	};
 
-        /**
-         * Install plugin via AJAX
-         */
-        function installPlugin(plugin, button, originalText) {
-            const formData = new FormData();
-            formData.append('action', 'digifusion_install_plugin');
-            formData.append('plugin', plugin);
-            formData.append('nonce', digifusionVars.nonce);
+	// The save button stays grey until something changes, and leaving with changes asks first.
+	const initForms = () => {
+		document.querySelectorAll('form[data-digifusion-form]').forEach((form) => {
+			const button = form.querySelector('.digifusion-form-actions [type="submit"]');
+			const status = form.querySelector('.digifusion-save-status');
+			let dirty = false;
 
-            fetch(digifusionVars.ajax_url, {
-                method: 'POST',
-                body: formData
-            })
-            .then(response => response.json())
-            .then(data => {
-                if (data.success) {
-                    showNotification(data.data.message, 'success');
-                    updateButton(button, data.data.status, plugin);
-                } else {
-                    showNotification(data.data || digifusionVars.strings.error, 'error');
-                    resetButton(button, originalText);
-                }
-            })
-            .catch(error => {
-                console.error('Error:', error);
-                showNotification(digifusionVars.strings.error, 'error');
-                resetButton(button, originalText);
-            });
-        }
+			if (!button) {
+				return;
+			}
+			button.disabled = true;
 
-        /**
-         * Activate plugin via AJAX
-         */
-        function activatePlugin(plugin, button, originalText) {
-            const formData = new FormData();
-            formData.append('action', 'digifusion_activate_plugin');
-            formData.append('plugin', plugin);
-            formData.append('nonce', digifusionVars.nonce);
+			const changed = () => {
+				if (dirty) {
+					return;
+				}
+				dirty = true;
+				button.disabled = false;
+				if (status) {
+					status.textContent = vars.strings.unsaved || '';
+				}
+			};
+			form.addEventListener('input', changed);
+			form.addEventListener('change', changed);
+			form.addEventListener('submit', () => {
+				dirty = false;
+			});
+			window.addEventListener('beforeunload', (event) => {
+				if (dirty) {
+					event.preventDefault();
+					event.returnValue = '';
+				}
+			});
+		});
+	};
 
-            fetch(digifusionVars.ajax_url, {
-                method: 'POST',
-                body: formData
-            })
-            .then(response => response.json())
-            .then(data => {
-                if (data.success) {
-                    showNotification(data.data.message, 'success');
-                    updateButton(button, data.data.status, plugin);
-                } else {
-                    showNotification(data.data || digifusionVars.strings.error, 'error');
-                    resetButton(button, originalText);
-                }
-            })
-            .catch(error => {
-                console.error('Error:', error);
-                showNotification(digifusionVars.strings.error, 'error');
-                resetButton(button, originalText);
-            });
-        }
+	// A secret field opens hidden; its button shows or hides it.
+	const initSecrets = () => {
+		document.addEventListener('click', (event) => {
+			const button = event.target.closest('[data-show-secret]');
+			if (!button) {
+				return;
+			}
+			const input = document.getElementById(button.dataset.showSecret);
+			if (!input) {
+				return;
+			}
+			const show = 'password' === input.type;
+			input.type = show ? 'text' : 'password';
+			button.textContent = show ? button.dataset.labelHide : button.dataset.labelShow;
+			button.setAttribute('aria-pressed', show ? 'true' : 'false');
+		});
+	};
 
-        /**
-         * Update button based on plugin status
-         */
-        function updateButton(button, status, plugin) {
-            button.disabled = false;
-            button.classList.remove('button-primary', 'button-secondary');
-            button.classList.add(status.button_class);
-            button.querySelector('span').textContent = status.button_text;
+	// A row with data-show-when follows the value of the field it names.
+	const initConditions = () => {
+		const rows = document.querySelectorAll('[data-show-when]');
+		const update = () => {
+			rows.forEach((row) => {
+				const field = document.querySelector(`[name="${row.dataset.showWhen}"]:checked, select[name="${row.dataset.showWhen}"]`);
+				const value = field ? field.value : '';
+				row.hidden = row.dataset.showValue ? value !== row.dataset.showValue : !field;
+			});
+		};
+		if (rows.length) {
+			document.addEventListener('change', update);
+			update();
+		}
+	};
 
-            // Update data attributes based on status
-            if (status.status === 'active') {
-                button.dataset.action = 'learn_more';
-                button.dataset.url = status.url;
-            } else if (status.status === 'inactive') {
-                button.dataset.action = 'activate';
-                delete button.dataset.url;
-            } else {
-                button.dataset.action = 'install';
-                delete button.dataset.url;
-            }
-        }
+	const init = () => {
+		initPlugins();
+		initForms();
+		initSecrets();
+		initConditions();
+	};
 
-        /**
-         * Reset button to original state
-         */
-        function resetButton(button, originalText) {
-            button.disabled = false;
-            button.querySelector('span').textContent = originalText;
-        }
-
-        /**
-         * Show notification message
-         */
-        function showNotification(message, type) {
-            // Remove existing notifications
-            const existingNotifications = document.querySelectorAll('.digifusion-notification');
-            existingNotifications.forEach(notification => notification.remove());
-
-            const notificationClass = type === 'success' ? 'notice-success' : 'notice-error';
-            const notificationHTML = `
-                <div class="notice ${notificationClass} is-dismissible digifusion-notification" style="margin: 1rem 0;">
-                    <p>${message}</p>
-                    <button type="button" class="notice-dismiss">
-                        <span class="screen-reader-text">Dismiss this notice.</span>
-                    </button>
-                </div>
-            `;
-
-            // Insert notification before the admin content
-            const adminContent = document.querySelector('.digifusion-admin-content');
-            if (adminContent) {
-                adminContent.insertAdjacentHTML('beforebegin', notificationHTML);
-                
-                // Handle dismiss button - get the notification that was just inserted
-                const newNotification = adminContent.previousElementSibling;
-                if (newNotification && newNotification.classList.contains('digifusion-notification')) {
-                    const dismissButton = newNotification.querySelector('.notice-dismiss');
-                    
-                    dismissButton.addEventListener('click', function() {
-                        fadeOut(newNotification, 300, function() {
-                            newNotification.remove();
-                        });
-                    });
-
-                    // Auto-dismiss success notifications after 5 seconds
-                    if (type === 'success') {
-                        setTimeout(function() {
-                            if (newNotification && newNotification.parentNode) {
-                                fadeOut(newNotification, 300, function() {
-                                    newNotification.remove();
-                                });
-                            }
-                        }, 5000);
-                    }
-                }
-            }
-        }
-
-        /**
-         * Fade out animation helper
-         */
-        function fadeOut(element, duration, callback) {
-            element.style.transition = `opacity ${duration}ms`;
-            element.style.opacity = '0';
-            
-            setTimeout(function() {
-                if (callback) callback();
-            }, duration);
-        }
-
-        /**
-         * Check plugin status on page load
-         */
-        function checkPluginStatus() {
-            const pluginButtons = document.querySelectorAll('.digifusion-plugin-action');
-            
-            pluginButtons.forEach(function(button) {
-                const plugin = button.dataset.plugin;
-                
-                const formData = new FormData();
-                formData.append('action', 'digifusion_get_plugin_status');
-                formData.append('plugin', plugin);
-                formData.append('nonce', digifusionVars.nonce);
-
-                fetch(digifusionVars.ajax_url, {
-                    method: 'POST',
-                    body: formData
-                })
-                .then(response => response.json())
-                .then(data => {
-                    if (data.success) {
-                        updateButton(button, data.data.status, plugin);
-                    }
-                })
-                .catch(error => {
-                    console.error('Error checking plugin status:', error);
-                });
-            });
-        }
-
-        // Check plugin status on page load
-        checkPluginStatus();
-    });
-
+	if ('loading' === document.readyState) {
+		document.addEventListener('DOMContentLoaded', init);
+	} else {
+		init();
+	}
 })();

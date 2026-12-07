@@ -54,7 +54,6 @@ class DigiFusion_Customizer {
 		add_action( 'customize_preview_init', array( $this, 'enqueue_customizer_preview_scripts' ) );
 
 		// Add AJAX handler for global color updates.
-		add_action( 'wp_ajax_digifusion_update_global_colors', array( $this, 'ajax_update_global_colors' ) );
 	}
 
 	/**
@@ -1238,33 +1237,6 @@ class DigiFusion_Customizer {
 		}
 
 		return json_encode( $sanitized );
-	}
-
-	/**
-	 * Handle AJAX request to update global colors.
-	 */
-	public function ajax_update_global_colors() {
-		// Verify nonce
-		if ( ! wp_verify_nonce( $_POST['nonce'], 'digifusion_customizer_nonce' ) ) {
-			wp_die( 'Security check failed' );
-		}
-
-		// Check permissions
-		if ( ! current_user_can( 'edit_theme_options' ) ) {
-			wp_die( 'Insufficient permissions' );
-		}
-
-		$global_colors = isset( $_POST['global_colors'] ) ? json_decode( stripslashes( $_POST['global_colors'] ), true ) : array();
-		$affected_settings = isset( $_POST['affected_settings'] ) ? (array) $_POST['affected_settings'] : array();
-
-		// Update the affected settings
-		foreach ( $affected_settings as $setting_id => $setting_value ) {
-			set_theme_mod( $setting_id, $setting_value );
-		}
-
-		wp_send_json_success( array(
-			'message' => 'Global colors updated successfully',
-		) );
 	}
 
 	/**

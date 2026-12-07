@@ -86,13 +86,13 @@ if ( ! function_exists( 'digifusion_page_header' ) || ! digifusion_page_header()
 								<div class="digi-author-header">
 									<?php
 									echo get_avatar( get_the_author_meta('ID'), 200, '', '', array('class' => 'digi-author-avatar') );
-									echo get_the_author_meta( 'display_name', get_the_author_meta( 'ID' )  );
+									echo esc_html( get_the_author_meta( 'display_name', get_the_author_meta( 'ID' ) ) );
 									?>
 								</div>
 								<?php
 							} else if ( is_archive() ) {
 								?>
-								<?php echo single_cat_title( '', false ); ?>
+								<?php echo esc_html( single_cat_title( '', false ) ); ?>
 								<?php
 							} else if (is_home() || is_singular( 'post' )) {
 								esc_html_e( 'Blog', 'digifusion' );

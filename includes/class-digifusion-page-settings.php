@@ -153,10 +153,11 @@ class DigiFusion_Page_Settings {
 							),
 						),
 					),
-					'single'        => true,
-					'type'          => 'object',
-					'default'       => array(),
-					'auth_callback' => function () {
+					'single'            => true,
+					'type'              => 'object',
+					'default'           => array(),
+					'sanitize_callback' => array( $this, 'sanitize_menu_colors' ),
+					'auth_callback'     => function () {
 						return current_user_can( 'edit_posts' );
 					},
 				)
@@ -296,6 +297,26 @@ class DigiFusion_Page_Settings {
 	}
 
 	/**
+	 * Keeps the three menu colors when each is a color: hex, rgb, hsl or a CSS variable.
+	 *
+	 * @param mixed $value Colors by state.
+	 * @return array
+	 */
+	public function sanitize_menu_colors( $value ) {
+		if ( is_string( $value ) ) {
+			$value = json_decode( $value, true );
+		}
+		$colors = array();
+		foreach ( array( 'normal', 'hover', 'current' ) as $state ) {
+			$color = isset( $value[ $state ] ) && is_string( $value[ $state ] ) ? trim( $value[ $state ] ) : '';
+			if ( 1 === preg_match( '/^(#[0-9a-f]{3,8}|(rgb|hsl)a?\([0-9.,%\s\/]+\)|var\(--[a-z0-9-]+\))$/i', $color ) ) {
+				$colors[ $state ] = $color;
+			}
+		}
+		return $colors;
+	}
+
+	/**
 	 * Add page-specific colors to dynamic CSS
 	 *
 	 * @param DigiFusion_Dynamic_CSS $dynamic_css Dynamic CSS instance
@@ -334,7 +355,9 @@ class DigiFusion_Page_Settings {
 				$menu_colors = json_decode( $menu_colors, true );
 			}
 
-			if ( ! is_array( $menu_colors ) ) {
+			// Values saved before 1.2.0 were not checked: only colors reach the CSS.
+			$menu_colors = $this->sanitize_menu_colors( $menu_colors );
+			if ( empty( $menu_colors ) ) {
 				continue;
 			}
 

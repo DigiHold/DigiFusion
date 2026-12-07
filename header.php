@@ -84,7 +84,7 @@ if ('transparent' === $header_type) {
 								do_action( 'digifusion_before_header_logo' );
 								?>
 								<div class="site-branding" <?php echo wp_kses_post( digifusion_get_schema_markup( 'organization' ) ); ?>>
-									<a href="<?php echo esc_url( home_url() ); ?>" class="digi-site-logo" aria-label="<?php echo get_bloginfo(); ?>" <?php echo wp_kses_post( digifusion_get_schema_property( 'url' ) ); ?>>
+									<a href="<?php echo esc_url( home_url() ); ?>" class="digi-site-logo" aria-label="<?php echo esc_attr( get_bloginfo( 'name' ) ); ?>" <?php echo wp_kses_post( digifusion_get_schema_property( 'url' ) ); ?>>
 										<?php
 										// Check for page-specific custom logo first, then theme logo
 										$logo_id = $custom_logo_id ? $custom_logo_id : get_theme_mod('custom_logo');

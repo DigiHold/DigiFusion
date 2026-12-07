@@ -411,17 +411,14 @@ class DigiFusion_Dynamic_CSS {
 	 * @return string CSS content
 	 */
 	public function generate_css_content() {
-		// Check if we have any customizations
-		if ( ! $this->has_customizations() ) {
-			return '';
-		}
-
 		// Reset CSS rules collector
 		$this->reset_css_rules();
 
-		// Generate all CSS rules
-		$this->generate_color_rules();
-		$this->generate_typography_rules();
+		// Customizer rules only when a setting differs from its default; rules added by hooks always.
+		if ( $this->has_customizations() ) {
+			$this->generate_color_rules();
+			$this->generate_typography_rules();
+		}
 
 		// Generate external CSS rules from hooks
 		$this->generate_external_css_rules();

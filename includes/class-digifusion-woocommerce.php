@@ -426,10 +426,8 @@ class DigiFusion_WooCommerce {
 		
 		if ( $cart_colors_modified ) {
 			// Get dynamic CSS instance and regenerate
-			if ( class_exists( 'DigiFusion_Dynamic_CSS' ) ) {
-				$dynamic_css = DigiFusion_Dynamic_CSS::get_instance();
-				$dynamic_css->generate_css_file();
-			}
+			// The CSS is printed inline on each request, so saving is enough; only page caches need a purge.
+			do_action( 'digifusion_dynamic_css_changed' );
 		}
 	}
 
@@ -712,14 +710,28 @@ class DigiFusion_WooCommerce {
 	}
 
 	/**
+	 * Whether a cart request comes from this site: a valid nonce, or for a visitor on a cached page
+	 * whose nonce expired, an Origin header that names this site. Another site cannot change a cart.
+	 *
+	 * @return bool
+	 */
+	private function cart_request_allowed() {
+		if ( check_ajax_referer( 'digifusion_cart_nonce', 'nonce', false ) ) {
+			return true;
+		}
+		if ( is_user_logged_in() || empty( $_SERVER['HTTP_ORIGIN'] ) ) {
+			return false;
+		}
+		$origin = wp_parse_url( esc_url_raw( wp_unslash( $_SERVER['HTTP_ORIGIN'] ) ) );
+		$home   = wp_parse_url( home_url() );
+		return isset( $origin['host'], $home['host'] ) && strtolower( $origin['host'] ) === strtolower( $home['host'] );
+	}
+
+	/**
 	 * AJAX handler to update cart item quantity
 	 */
 	public function ajax_update_cart_item() {
-		// Use check_ajax_referer with die=false for cart operations
-		$nonce_check = check_ajax_referer( 'digifusion_cart_nonce', 'nonce', false );
-		
-		// For cart operations, we allow non-logged users but still verify the nonce when possible
-		if ( ! $nonce_check && is_user_logged_in() ) {
+		if ( ! $this->cart_request_allowed() ) {
 			wp_send_json_error( array( 'message' => __( 'Security check failed', 'digifusion' ) ) );
 			return;
 		}
@@ -767,11 +779,7 @@ class DigiFusion_WooCommerce {
 	 * AJAX handler to remove cart item
 	 */
 	public function ajax_remove_cart_item() {
-		// Use check_ajax_referer with die=false for cart operations
-		$nonce_check = check_ajax_referer( 'digifusion_cart_nonce', 'nonce', false );
-		
-		// For cart operations, we allow non-logged users but still verify the nonce when possible
-		if ( ! $nonce_check && is_user_logged_in() ) {
+		if ( ! $this->cart_request_allowed() ) {
 			wp_send_json_error( array( 'message' => __( 'Security check failed', 'digifusion' ) ) );
 			return;
 		}
