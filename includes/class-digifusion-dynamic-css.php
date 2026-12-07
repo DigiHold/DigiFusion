@@ -823,7 +823,8 @@ class DigiFusion_Dynamic_CSS {
 			return array();
 		}
 		
-		$colors = json_decode( $color_group, true );
+		// The Customizer saves JSON; a value set in code may already be an array.
+		$colors = is_array( $color_group ) ? $color_group : json_decode( (string) $color_group, true );
 		return is_array( $colors ) ? $colors : array();
 	}
 
@@ -838,7 +839,7 @@ class DigiFusion_Dynamic_CSS {
 			return array();
 		}
 		
-		$typography = json_decode( $typography_value, true );
+		$typography = is_array( $typography_value ) ? $typography_value : json_decode( (string) $typography_value, true );
 		return is_array( $typography ) ? $typography : array();
 	}
 
