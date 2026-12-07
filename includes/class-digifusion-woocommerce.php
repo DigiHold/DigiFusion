@@ -38,7 +38,6 @@ class DigiFusion_WooCommerce {
 		add_action( 'digifusion_dynamic_css_generate', array( $this, 'generate_cart_colors_css' ) );
 
 		// Add css to dynamic style
-		add_action( 'customize_save_after', array( $this, 'maybe_regenerate_css_on_cart_colors' ) );
 		
 		// Enqueue WooCommerce assets
 		add_action( 'wp_enqueue_scripts', array( $this, 'enqueue_assets' ) );
@@ -417,21 +416,6 @@ class DigiFusion_WooCommerce {
 	}
 
 	/**
-	 * Regenerate CSS when cart colors are saved
-	 */
-	public function maybe_regenerate_css_on_cart_colors() {
-		// Check if cart colors were modified
-		$cart_colors_modified = isset( $_POST['customized'] ) && 
-							strpos( $_POST['customized'], 'digifusion_woocommerce_cart_colors' ) !== false;
-		
-		if ( $cart_colors_modified ) {
-			// Get dynamic CSS instance and regenerate
-			// The CSS is printed inline on each request, so saving is enough; only page caches need a purge.
-			do_action( 'digifusion_dynamic_css_changed' );
-		}
-	}
-
-	/**
 	 * Enqueue WooCommerce assets.
 	 */
 	public function enqueue_assets() {
@@ -710,8 +694,8 @@ class DigiFusion_WooCommerce {
 	}
 
 	/**
-	 * Whether a cart request comes from this site: a valid nonce, or for a visitor on a cached page
-	 * whose nonce expired, an Origin header that names this site. Another site cannot change a cart.
+	 * Whether a cart request comes from this site: a valid nonce, or on a cached page whose nonce
+	 * expired, an Origin header that names this site exactly. Another site cannot change a cart.
 	 *
 	 * @return bool
 	 */
@@ -719,12 +703,14 @@ class DigiFusion_WooCommerce {
 		if ( check_ajax_referer( 'digifusion_cart_nonce', 'nonce', false ) ) {
 			return true;
 		}
-		if ( is_user_logged_in() || empty( $_SERVER['HTTP_ORIGIN'] ) ) {
+		if ( empty( $_SERVER['HTTP_ORIGIN'] ) ) {
 			return false;
 		}
-		$origin = wp_parse_url( esc_url_raw( wp_unslash( $_SERVER['HTTP_ORIGIN'] ) ) );
+		// Scheme, host and port must all be those of the site.
+		$origin = strtolower( untrailingslashit( esc_url_raw( wp_unslash( $_SERVER['HTTP_ORIGIN'] ) ) ) );
 		$home   = wp_parse_url( home_url() );
-		return isset( $origin['host'], $home['host'] ) && strtolower( $origin['host'] ) === strtolower( $home['host'] );
+		$site   = strtolower( $home['scheme'] . '://' . $home['host'] . ( isset( $home['port'] ) ? ':' . $home['port'] : '' ) );
+		return $origin === $site;
 	}
 
 	/**
@@ -743,8 +729,8 @@ class DigiFusion_WooCommerce {
 			}
 		}
 
-		$cart_item_key = sanitize_text_field( $_POST['cart_item_key'] );
-		$quantity = intval( $_POST['quantity'] );
+		$cart_item_key = isset( $_POST['cart_item_key'] ) ? sanitize_text_field( wp_unslash( $_POST['cart_item_key'] ) ) : ''; // phpcs:ignore WordPress.Security.NonceVerification.Missing -- Checked in cart_request_allowed().
+		$quantity      = isset( $_POST['quantity'] ) ? (int) $_POST['quantity'] : 0; // phpcs:ignore WordPress.Security.NonceVerification.Missing -- Checked in cart_request_allowed().
 
 		if ( empty( $cart_item_key ) ) {
 			wp_send_json_error( array( 'message' => __( 'Invalid cart item', 'digifusion' ) ) );
@@ -756,7 +742,27 @@ class DigiFusion_WooCommerce {
 			return;
 		}
 
-		// Update cart item quantity
+		$values = WC()->cart->get_cart_item( $cart_item_key );
+		if ( empty( $values ) ) {
+			wp_send_json_error( array( 'message' => __( 'Invalid cart item', 'digifusion' ) ) );
+			return;
+		}
+
+		// The same checks as the cart page: the shop's validation, one per order, the stock left.
+		if ( $quantity > 0 ) {
+			$product = $values['data'];
+			if ( $product && $product->is_sold_individually() ) {
+				$quantity = 1;
+			}
+			if ( $product && $product->managing_stock() && ! $product->backorders_allowed() ) {
+				$quantity = min( $quantity, (int) $product->get_stock_quantity() );
+			}
+			if ( ! apply_filters( 'woocommerce_update_cart_validation', true, $cart_item_key, $values, $quantity ) ) {
+				wp_send_json_error( array( 'message' => __( 'This quantity is not available.', 'digifusion' ) ) );
+				return;
+			}
+		}
+
 		if ( $quantity <= 0 ) {
 			WC()->cart->remove_cart_item( $cart_item_key );
 		} else {
@@ -791,7 +797,7 @@ class DigiFusion_WooCommerce {
 			}
 		}
 
-		$cart_item_key = sanitize_text_field( $_POST['cart_item_key'] );
+		$cart_item_key = isset( $_POST['cart_item_key'] ) ? sanitize_text_field( wp_unslash( $_POST['cart_item_key'] ) ) : ''; // phpcs:ignore WordPress.Security.NonceVerification.Missing -- Checked in cart_request_allowed().
 
 		if ( empty( $cart_item_key ) ) {
 			wp_send_json_error( array( 'message' => __( 'Invalid cart item', 'digifusion' ) ) );
@@ -852,15 +858,9 @@ class DigiFusion_WooCommerce {
 			return $color;
 		}
 
-		// Sanitize rgba colors
-		if ( strpos( $color, 'rgba' ) !== false ) {
-			$color = str_replace( ' ', '', $color );
-			if ( preg_match( '/^rgba\((\d{1,3}),(\d{1,3}),(\d{1,3}),([0-9\.]{1,4})\)$/', $color ) ) {
-				return $color;
-			}
-		}
-
-		return sanitize_text_field( $color );
+		// rgb, hsl or a CSS variable; anything else could break the CSS of every page.
+		$color = trim( (string) $color );
+		return 1 === preg_match( '/^((rgb|hsl)a?\([0-9.,%\s\/]+\)|var\(--[a-z0-9-]+\))$/i', $color ) ? $color : '';
 	}
 
 	/**

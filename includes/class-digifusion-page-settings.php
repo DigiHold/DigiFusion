@@ -322,26 +322,11 @@ class DigiFusion_Page_Settings {
 	 * @param DigiFusion_Dynamic_CSS $dynamic_css Dynamic CSS instance
 	 */
 	public function add_page_colors_to_dynamic_css( $dynamic_css ) {
-		// Get all posts with custom menu colors
-		$posts_with_colors = get_posts(
-			array(
-				'post_type'      => $this->get_supported_post_types(),
-				'post_status'    => 'publish',
-				'posts_per_page' => -1,
-				'meta_query'     => array(
-					array(
-						'key'     => 'digifusion_menu_colors',
-						'value'   => '',
-						'compare' => '!=',
-					),
-				),
-				'fields'         => 'ids',
-			)
-		);
-
-		if ( empty( $posts_with_colors ) ) {
+		// Only the page being shown needs its rules: its body class is the only one on the page.
+		if ( ! is_singular( $this->get_supported_post_types() ) ) {
 			return;
 		}
+		$posts_with_colors = array( (int) get_queried_object_id() );
 
 		foreach ( $posts_with_colors as $post_id ) {
 			$menu_colors = get_post_meta( $post_id, 'digifusion_menu_colors', true );
