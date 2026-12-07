@@ -79,9 +79,10 @@ Yes, DigiFusion is fully translation ready and can be translated into any langua
 = 1.2.0 - December 7, 2026 =
 * Added: A new DigiFusion screen under Appearance, with links to the Customizer, the menus, the plugins made for the theme and the help pages.
 * Added: The screens of DigiFusion Pro 1.1.0 open as tabs of this screen, and the Site Builder is one click away.
-* Security: Page menu colors only accept colors, so a value can no longer break the styles of the site.
+* Security: Page menu colors and cart icon colors only accept colors, so a value can no longer break the styles of the site.
 * Security: Product names and links in the mini cart are escaped, and another site can no longer change the cart of a visitor.
 * Security: Installing or activating a recommended plugin from the dashboard now checks the request and the role of the person who clicks.
-* Fixed: Page menu colors and cart colors now show on a site that keeps the Customizer defaults.
+* Fixed: Page menu colors and cart colors now show on a site that keeps the Customizer defaults, and page menu colors are printed on their own page only.
+* Fixed: Quantities changed in the mini cart follow the stock and the one per order setting of each product.
 * Fixed: Publishing cart colors in the Customizer no longer ends with an error.
 * Removed: An unused request that could save theme settings without checking them.
