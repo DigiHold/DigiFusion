@@ -12,6 +12,8 @@
     --da-ground: #f9f9fb;
     --da-panel: #fff;
     --da-field-line: #d1d3dd;
+    --da-accent-soft: #f0f4fd;
+    --da-accent-line: #c3d1f3;
     --da-accent: #4a6fd4;
     --da-accent-hover: #3f63c8;
     --da-on-accent: #fff;
@@ -261,14 +263,41 @@
     font-size: 13px;
 }
 
-.digifusion-pro-line {
-    margin: 10px 0 0;
-    font-size: 13.5px;
+.digifusion-upgrade {
+    max-width: 560px;
+    margin: 28px 0;
+    padding: 18px 16px 16px;
+    border: 1px solid var(--da-accent-line);
+    border-radius: var(--da-radius-panel);
+    background: var(--da-accent-soft);
 
-    a {
-        color: var(--da-ink);
-        font-weight: 600;
+    p {
+        margin: 0 0 10px;
+        color: var(--da-text);
+        font-size: 12.5px;
+        line-height: 1.5;
     }
+}
+
+.digifusion-admin-wrap .digifusion-upgrade .digifusion-upgrade-title {
+    margin-bottom: 2px;
+    color: var(--da-ink);
+    font-size: 14px;
+    font-weight: 650;
+}
+
+.digifusion-admin-wrap .digifusion-upgrade .digifusion-upgrade-price {
+    color: var(--da-muted);
+    font-size: 12px;
+}
+
+.digifusion-admin-wrap .digifusion-upgrade-hide {
+    display: inline-block;
+    margin: 10px 0 0 16px;
+    color: var(--da-muted);
+    font-size: 12px;
+    text-decoration: underline;
+    text-underline-offset: 3px;
 }
 
 /* Settings of a screen: sections, then rows with the name on the left and the control on the right. */

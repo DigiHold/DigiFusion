@@ -98,9 +98,9 @@ class DigiFusion_Customizer {
 				$wp_customize,
 				'digifusion_pro_section',
 				array(
-					'title' => esc_html__( '🚀 Build Your Entire Website with DigiFusion Pro', 'digifusion' ),
-					'description' => esc_html__( 'Create and customize every part of your site - headers, footers, pages, and templates with our powerful site builder.', 'digifusion' ),
-					'button_text' => esc_html__( 'Upgrade Now', 'digifusion' ),
+					'title' => esc_html__( 'DigiFusion Pro', 'digifusion' ),
+					'description' => esc_html__( 'For sites that want to build their own header, footer and shop pages.', 'digifusion' ),
+					'button_text' => esc_html__( 'See DigiBundle', 'digifusion' ),
 					'button_url' => 'https://digihold.me/pricing/?utm_source=digifusion-customize&utm_campaign=gopro&utm_medium=wp-dash',
 					'priority' => 999999,
 				)

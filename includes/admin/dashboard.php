@@ -93,12 +93,14 @@ $config  = $dashboard->get_plugins();
 			<p class="digifusion-list-message" data-plugin-message role="status" hidden></p>
 		</section>
 
-		<?php if ( ! $dashboard->is_digifusion_pro_active() ) : ?>
-			<section class="digifusion-sheet-section">
-				<h2><?php esc_html_e( 'DigiFusion Pro', 'digifusion' ); ?></h2>
-				<p class="description"><?php esc_html_e( 'A Site Builder for the header, the footer, archives, posts and shop pages, each with its own display rules, and an AI writer in the post editor. It comes with the DigiBundle.', 'digifusion' ); ?></p>
-				<p class="digifusion-pro-line"><a href="https://digihold.me/pricing/" target="_blank" rel="noopener noreferrer"><?php esc_html_e( 'See what the DigiBundle includes', 'digifusion' ); ?></a></p>
-			</section>
+		<?php if ( ! $dashboard->is_digifusion_pro_active() && ! get_user_meta( get_current_user_id(), 'digifusion_hide_upgrade', true ) ) : ?>
+			<aside class="digifusion-upgrade" aria-label="<?php esc_attr_e( 'DigiFusion Pro', 'digifusion' ); ?>">
+				<p class="digifusion-upgrade-title"><?php esc_html_e( 'DigiFusion Pro', 'digifusion' ); ?></p>
+				<p><?php esc_html_e( 'For sites that want to build their own header, footer and shop pages.', 'digifusion' ); ?></p>
+				<p class="digifusion-upgrade-price"><?php esc_html_e( 'In DigiBundle with 8 other Pro products, from $129 a year, with a full refund within 30 days.', 'digifusion' ); ?></p>
+				<a class="digifusion-button" href="https://digihold.me/pricing/?utm_source=digifusion&amp;utm_medium=dashboard" target="_blank" rel="noopener noreferrer"><?php esc_html_e( 'See DigiBundle', 'digifusion' ); ?></a>
+				<a class="digifusion-upgrade-hide" href="<?php echo esc_url( wp_nonce_url( admin_url( 'admin-post.php?action=digifusion_hide_upgrade' ), 'digifusion_hide_upgrade' ) ); ?>"><?php esc_html_e( 'Hide this box', 'digifusion' ); ?></a>
+			</aside>
 		<?php endif; ?>
 
 		<section class="digifusion-sheet-section">
