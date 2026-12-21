@@ -378,3 +378,16 @@ function digifusion_the_posts_navigation() {
 		echo '</div>';
 	}
 }
+
+/**
+ * Where Support leads: the WordPress.org forum, or the support space of the digihold.me account while a licence
+ * covers DigiFusion Pro on this site.
+ *
+ * @return string
+ */
+function digifusion_support_url() {
+	if ( function_exists( 'digihold_license' ) && did_action( 'plugins_loaded' ) && digihold_license()->can_update( 'digifusion-pro' ) ) {
+		return 'https://digihold.me/my-account/?section=support';
+	}
+	return 'https://wordpress.org/support/theme/digifusion/';
+}

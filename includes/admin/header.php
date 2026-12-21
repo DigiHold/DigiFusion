@@ -24,7 +24,7 @@ defined( 'ABSPATH' ) || exit;
 	</nav>
 	<div class="digifusion-header-help">
 		<a href="https://digihold.me/docs/digifusion/" target="_blank" rel="noopener noreferrer"><?php esc_html_e( 'Documentation', 'digifusion' ); ?></a>
-		<a href="https://digihold.me/contact/" target="_blank" rel="noopener noreferrer"><?php esc_html_e( 'Support', 'digifusion' ); ?></a>
+		<a href="<?php echo esc_url( digifusion_support_url() ); ?>" target="_blank" rel="noopener noreferrer"><?php esc_html_e( 'Support', 'digifusion' ); ?></a>
 	</div>
 </header>
 <hr class="wp-header-end" />

@@ -118,7 +118,7 @@ $config  = $dashboard->get_plugins();
 						<h3><?php esc_html_e( 'Support', 'digifusion' ); ?></h3>
 						<p><?php esc_html_e( 'Write to us when something does not work as you expect.', 'digifusion' ); ?></p>
 					</div>
-					<a class="digifusion-button-secondary" href="https://digihold.me/contact/" target="_blank" rel="noopener noreferrer"><?php esc_html_e( 'Contact us', 'digifusion' ); ?></a>
+					<a class="digifusion-button-secondary" href="<?php echo esc_url( digifusion_support_url() ); ?>" target="_blank" rel="noopener noreferrer"><?php esc_html_e( 'Get support', 'digifusion' ); ?></a>
 				</li>
 				<li>
 					<div>
