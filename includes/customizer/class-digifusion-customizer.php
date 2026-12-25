@@ -527,7 +527,7 @@ class DigiFusion_Customizer {
 						),
 						array(
 							'key'     => 'active',
-							'label'   => __( 'Active', 'digifusion' ),
+							'label'   => _x( 'Active', 'state of a color, beside Normal and Hover', 'digifusion' ),
 							'default' => '#27293b',
 						),
 					),
