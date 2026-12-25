@@ -3,8 +3,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: DigiFusion 1.2.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/theme/digifusion\n"
-"POT-Creation-Date: 2026-12-25T10:03:49+00:00\n"
-"PO-Revision-Date: 2026-12-25T12:29:05+00:00\n"
+"POT-Creation-Date: 2026-12-25T14:21:24+00:00\n"
+"PO-Revision-Date: 2026-12-25T14:40:53+00:00\n"
 "Last-Translator: DigiHold\n"
 "Language-Team: de_DE_formal\n"
 "Language: de_DE_formal\n"
@@ -124,7 +124,7 @@ msgstr "Option auswählen"
 
 #: digicommerce/single-product.php:277
 msgid "Features"
-msgstr "Funktionen"
+msgstr "Merkmale"
 
 #. translators: %s: Price
 #: digicommerce/single-product.php:313
@@ -254,7 +254,7 @@ msgstr "Beschreiben Sie Ihre Website, und der Agent baut die Seiten aus Blöcken
 msgid "Sell digital products, services and courses from your own WordPress site."
 msgstr "Verkaufen Sie digitale Produkte, Dienstleistungen und Kurse über Ihre eigene WordPress-Website."
 
-#: includes/admin/dashboard.php:43 includes/class-digifusion-dashboard.php:121 includes/customizer/class-digifusion-customizer.php:530
+#: includes/admin/dashboard.php:43 includes/class-digifusion-dashboard.php:121
 msgid "Active"
 msgstr "Aktiv"
 
@@ -778,6 +778,11 @@ msgstr "Menü"
 msgid "Mobile Icon"
 msgstr "Icon des mobilen Menüs"
 
+#: includes/customizer/class-digifusion-customizer.php:530
+msgctxt "state of a color, beside Normal and Hover"
+msgid "Active"
+msgstr "Aktiv"
+
 #: includes/customizer/class-digifusion-customizer.php:560
 msgid "Mobile Submenu"
 msgstr "Mobiles Untermenü"
@@ -1109,7 +1114,7 @@ msgstr "Schriftstil"
 
 #: resources/js/customizer/customizer-controls.js:1288
 msgid "Text Transform"
-msgstr "Texttransformation"
+msgstr "Schreibweise"
 
 #: resources/js/customizer/customizer-controls.js:1300
 msgid "Text Decoration"

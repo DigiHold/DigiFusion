@@ -3,8 +3,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: DigiFusion 1.2.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/theme/digifusion\n"
-"POT-Creation-Date: 2026-12-25T10:03:49+00:00\n"
-"PO-Revision-Date: 2026-12-25T12:29:05+00:00\n"
+"POT-Creation-Date: 2026-12-25T14:21:24+00:00\n"
+"PO-Revision-Date: 2026-12-25T14:40:53+00:00\n"
 "Last-Translator: DigiHold\n"
 "Language-Team: it_IT\n"
 "Language: it_IT\n"
@@ -254,7 +254,7 @@ msgstr "Descrivi il tuo sito e l'agente del plugin costruisce le pagine con bloc
 msgid "Sell digital products, services and courses from your own WordPress site."
 msgstr "Vendi prodotti digitali, servizi e corsi dal tuo sito WordPress."
 
-#: includes/admin/dashboard.php:43 includes/class-digifusion-dashboard.php:121 includes/customizer/class-digifusion-customizer.php:530
+#: includes/admin/dashboard.php:43 includes/class-digifusion-dashboard.php:121
 msgid "Active"
 msgstr "Attivo"
 
@@ -777,6 +777,11 @@ msgstr "Menu"
 #: includes/customizer/class-digifusion-customizer.php:514
 msgid "Mobile Icon"
 msgstr "Icona mobile"
+
+#: includes/customizer/class-digifusion-customizer.php:530
+msgctxt "state of a color, beside Normal and Hover"
+msgid "Active"
+msgstr "Attivo"
 
 #: includes/customizer/class-digifusion-customizer.php:560
 msgid "Mobile Submenu"

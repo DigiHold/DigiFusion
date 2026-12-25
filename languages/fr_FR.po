@@ -3,8 +3,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: DigiFusion 1.2.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/theme/digifusion\n"
-"POT-Creation-Date: 2026-12-25T10:03:49+00:00\n"
-"PO-Revision-Date: 2026-12-25T12:29:05+00:00\n"
+"POT-Creation-Date: 2026-12-25T14:21:24+00:00\n"
+"PO-Revision-Date: 2026-12-25T14:40:53+00:00\n"
 "Last-Translator: DigiHold\n"
 "Language-Team: fr_FR\n"
 "Language: fr_FR\n"
@@ -76,7 +76,7 @@ msgstr "Les commentaires sont fermés."
 
 #: comments.php:103
 msgid "We need your opinion !"
-msgstr "Nous avons besoin de votre avis !"
+msgstr "Donnez-nous votre avis !"
 
 #: comments.php:108
 msgid "Your comment"
@@ -124,7 +124,7 @@ msgstr "Sélectionnez une option"
 
 #: digicommerce/single-product.php:277
 msgid "Features"
-msgstr "Fonctionnalités"
+msgstr "Caractéristiques"
 
 #. translators: %s: Price
 #: digicommerce/single-product.php:313
@@ -254,9 +254,9 @@ msgstr "Décrivez votre site : l’agent de l’extension construit les pages a
 msgid "Sell digital products, services and courses from your own WordPress site."
 msgstr "Vendez des produits numériques, des services et des cours depuis votre propre site WordPress."
 
-#: includes/admin/dashboard.php:43 includes/class-digifusion-dashboard.php:121 includes/customizer/class-digifusion-customizer.php:530
+#: includes/admin/dashboard.php:43 includes/class-digifusion-dashboard.php:121
 msgid "Active"
-msgstr "Actif"
+msgstr "Active"
 
 #: includes/admin/dashboard.php:44
 msgid "Installed, not active"
@@ -575,7 +575,7 @@ msgstr "Affichez l’icône du panier dans l’entête"
 
 #: includes/class-digifusion-woocommerce.php:212
 msgid "Enable Counter"
-msgstr "Activer le compteur"
+msgstr "Afficher le compteur"
 
 #: includes/class-digifusion-woocommerce.php:213
 msgid "Show item count on cart icon"
@@ -583,7 +583,7 @@ msgstr "Affichez le nombre d’articles sur l’icône du panier"
 
 #: includes/class-digifusion-woocommerce.php:235
 msgid "Enable Price"
-msgstr "Activer le prix"
+msgstr "Afficher le prix"
 
 #: includes/class-digifusion-woocommerce.php:236
 msgid "Show total price on cart icon"
@@ -652,7 +652,7 @@ msgstr "Échec de la vérification de sécurité"
 
 #: includes/class-digifusion-woocommerce.php:736 includes/class-digifusion-woocommerce.php:747 includes/class-digifusion-woocommerce.php:803
 msgid "Invalid cart item"
-msgstr "Article du panier invalide"
+msgstr "Article du panier non valide"
 
 #: includes/class-digifusion-woocommerce.php:741 includes/class-digifusion-woocommerce.php:808
 msgid "Cart not available"
@@ -777,6 +777,11 @@ msgstr "Menu"
 #: includes/customizer/class-digifusion-customizer.php:514
 msgid "Mobile Icon"
 msgstr "Icône du menu mobile"
+
+#: includes/customizer/class-digifusion-customizer.php:530
+msgctxt "state of a color, beside Normal and Hover"
+msgid "Active"
+msgstr "Actif"
 
 #: includes/customizer/class-digifusion-customizer.php:560
 msgid "Mobile Submenu"
@@ -1033,7 +1038,7 @@ msgstr "Times New Roman"
 
 #: resources/js/customizer/customizer-controls.js:857 resources/js/customizer/customizer-controls.js:888
 msgid "Georgia"
-msgstr "Géorgie"
+msgstr "Georgia"
 
 #: resources/js/customizer/customizer-controls.js:858 resources/js/customizer/customizer-controls.js:889
 msgid "Courier New"
