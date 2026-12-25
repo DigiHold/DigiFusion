@@ -1,0 +1,1258 @@
+# Copyright (C) 2026 DigiHold
+# This file is distributed under the GNU GPL version 2.
+msgid ""
+msgstr ""
+"Project-Id-Version: DigiFusion 1.2.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/digifusion\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-25T10:03:49+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: digifusion\n"
+
+#. Theme Name of the theme
+#: style.css
+#: includes/class-digifusion-dashboard.php:90
+#: includes/class-digifusion-dashboard.php:91
+msgid "DigiFusion"
+msgstr ""
+
+#. Theme URI of the theme
+#: style.css
+msgid "https://digihold.me/wordpress-classic-theme/"
+msgstr ""
+
+#. Description of the theme
+#: style.css
+msgid "DigiFusion is the ultimate WordPress theme for those who demand both speed and flexibility. Engineered with performance at its core, this ultra-lightweight theme delivers exceptional loading speeds while offering powerful customization tools that adapt to any vision. Whether you're launching a professional business website, showcasing a creative portfolio, building an online store, or starting a personal blog, DigiFusion provides the perfect foundation. Its innovative builder system and advanced block support give you complete creative control without compromising on performance. DigiFusion stands out with its unique combination of speed optimization and design flexibility. DigiFusion maintains lightning-fast performance while providing enterprise-level customization capabilities. The theme is built with modern web standards and follows best practices for SEO, accessibility, and user experience."
+msgstr ""
+
+#. Author of the theme
+#: style.css
+msgid "DigiHold"
+msgstr ""
+
+#. Author URI of the theme
+#: style.css
+msgid "https://digihold.me"
+msgstr ""
+
+#: 404.php:31
+msgid "404"
+msgstr ""
+
+#: 404.php:33
+msgid "Sorry, the page you are looking for could not be found."
+msgstr ""
+
+#: 404.php:36
+msgid "Back to homepage"
+msgstr ""
+
+#: comments.php:44
+msgctxt "comments title"
+msgid "One Comment"
+msgid_plural "%1$s Comments"
+msgstr[0] ""
+msgstr[1] ""
+
+#: comments.php:75
+msgid "Comments navigation"
+msgstr ""
+
+#: comments.php:79
+msgid "&larr; Older comments"
+msgstr ""
+
+#: comments.php:85
+msgid "More recent comments &rarr;"
+msgstr ""
+
+#: comments.php:94
+msgid "Comments are closed."
+msgstr ""
+
+#: comments.php:103
+msgid "We need your opinion !"
+msgstr ""
+
+#: comments.php:108
+msgid "Your comment"
+msgstr ""
+
+#: comments.php:114
+msgid "Your name"
+msgstr ""
+
+#: comments.php:120
+msgid "Your email"
+msgstr ""
+
+#: comments.php:126
+msgid "Your website"
+msgstr ""
+
+#: comments.php:130
+msgid "Send comment"
+msgstr ""
+
+#: digicommerce/product-archive.php:117
+#: digicommerce/single-product.php:174
+msgid "From:"
+msgstr ""
+
+#: digicommerce/product-archive.php:146
+msgid "View Product"
+msgstr ""
+
+#: digicommerce/product-archive.php:161
+#: functions.php:356
+msgid "Previous"
+msgstr ""
+
+#: digicommerce/product-archive.php:162
+#: functions.php:357
+msgid "Next"
+msgstr ""
+
+#: digicommerce/product-archive.php:174
+msgid "No products found."
+msgstr ""
+
+#: digicommerce/single-product.php:209
+#: digicommerce/single-product.php:322
+msgid "Select an option"
+msgstr ""
+
+#: digicommerce/single-product.php:277
+msgid "Features"
+msgstr ""
+
+#. translators: %s: Price
+#: digicommerce/single-product.php:313
+#, php-format
+msgid "Purchase for %s"
+msgstr ""
+
+#: digicommerce/single-product.php:333
+msgid "Category:"
+msgstr ""
+
+#: digicommerce/single-product.php:359
+#: template-parts/content-archive.php:140
+msgid "Tags:"
+msgstr ""
+
+#: digicommerce/single-product.php:382
+msgid "Share on:"
+msgstr ""
+
+#: digicommerce/single-product.php:387
+msgid "Facebook"
+msgstr ""
+
+#: digicommerce/single-product.php:393
+msgid "X (Twitter)"
+msgstr ""
+
+#: digicommerce/single-product.php:399
+msgid "Pinterest"
+msgstr ""
+
+#: digicommerce/single-product.php:405
+msgid "Email"
+msgstr ""
+
+#: digicommerce/single-product.php:416
+#: includes/class-digifusion-page-metaboxes.php:224
+#: resources/js/admin/page-settings.js:263
+msgid "Description"
+msgstr ""
+
+#. translators: %1$s: Current year, %2$s: Site name
+#: footer.php:112
+#, php-format
+msgid "© %1$s %2$s. All rights reserved."
+msgstr ""
+
+#: functions.php:107
+msgid "Primary Menu"
+msgstr ""
+
+#: functions.php:108
+msgid "Footer Menu"
+msgstr ""
+
+#: functions.php:125
+msgid "Sidebar"
+msgstr ""
+
+#: functions.php:127
+msgid "Add widgets here."
+msgstr ""
+
+#: functions.php:137
+msgid "Footer 1"
+msgstr ""
+
+#: functions.php:139
+#: functions.php:151
+#: functions.php:163
+#: functions.php:175
+msgid "Add footer widgets here."
+msgstr ""
+
+#: functions.php:149
+msgid "Footer 2"
+msgstr ""
+
+#: functions.php:161
+msgid "Footer 3"
+msgstr ""
+
+#: functions.php:173
+msgid "Footer 4"
+msgstr ""
+
+#: header.php:42
+#: header.php:43
+msgid "Skip to content"
+msgstr ""
+
+#: header.php:106
+msgid "Toggle navigation menu"
+msgstr ""
+
+#: includes/admin/dashboard.php:16
+msgid "Colors, fonts and layout"
+msgstr ""
+
+#: includes/admin/dashboard.php:17
+msgid "Pick the colors, the fonts and the widths that every page of the site uses."
+msgstr ""
+
+#: includes/admin/dashboard.php:21
+msgid "Site identity"
+msgstr ""
+
+#: includes/admin/dashboard.php:22
+msgid "Set the logo, the site title, the tagline and the icon of the browser tab."
+msgstr ""
+
+#: includes/admin/dashboard.php:26
+msgid "Menus"
+msgstr ""
+
+#: includes/admin/dashboard.php:27
+msgid "Choose the links of the header menu and where each menu appears."
+msgstr ""
+
+#: includes/admin/dashboard.php:33
+#: includes/class-digifusion-dashboard.php:146
+msgid "Site Builder"
+msgstr ""
+
+#: includes/admin/dashboard.php:34
+msgid "Design the header, the footer and the templates of archives, posts and shop pages with blocks."
+msgstr ""
+
+#: includes/admin/dashboard.php:39
+msgid "Describe your site and its agent builds the pages with blocks you can change by hand."
+msgstr ""
+
+#: includes/admin/dashboard.php:40
+msgid "Sell digital products, services and courses from your own WordPress site."
+msgstr ""
+
+#: includes/admin/dashboard.php:43
+#: includes/class-digifusion-dashboard.php:121
+#: includes/customizer/class-digifusion-customizer.php:530
+msgid "Active"
+msgstr ""
+
+#: includes/admin/dashboard.php:44
+msgid "Installed, not active"
+msgstr ""
+
+#: includes/admin/dashboard.php:45
+msgid "Not installed"
+msgstr ""
+
+#: includes/admin/dashboard.php:52
+msgid "Shape your site"
+msgstr ""
+
+#: includes/admin/dashboard.php:53
+msgid "Most changes happen in the Customizer, which shows the site as you change it."
+msgstr ""
+
+#: includes/admin/dashboard.php:61
+msgid "Open"
+msgstr ""
+
+#: includes/admin/dashboard.php:68
+msgid "Plugins made for DigiFusion"
+msgstr ""
+
+#: includes/admin/dashboard.php:69
+msgid "Both are free on WordPress.org and take the colors and fonts of the theme."
+msgstr ""
+
+#: includes/admin/dashboard.php:83
+msgid "Install"
+msgstr ""
+
+#: includes/admin/dashboard.php:85
+msgid "Activate"
+msgstr ""
+
+#: includes/admin/dashboard.php:87
+msgid "Learn more"
+msgstr ""
+
+#: includes/admin/dashboard.php:97
+#: includes/admin/dashboard.php:98
+#: includes/customizer/class-digifusion-customizer.php:101
+msgid "DigiFusion Pro"
+msgstr ""
+
+#: includes/admin/dashboard.php:99
+#: includes/customizer/class-digifusion-customizer.php:102
+msgid "For sites that want to build their own header, footer and shop pages."
+msgstr ""
+
+#: includes/admin/dashboard.php:100
+msgid "In DigiBundle with 8 other Pro products, from $129 a year, with a full refund within 30 days."
+msgstr ""
+
+#: includes/admin/dashboard.php:101
+#: includes/customizer/class-digifusion-customizer.php:103
+msgid "See DigiBundle"
+msgstr ""
+
+#: includes/admin/dashboard.php:102
+msgid "Hide this box"
+msgstr ""
+
+#: includes/admin/dashboard.php:107
+msgid "Help"
+msgstr ""
+
+#: includes/admin/dashboard.php:111
+#: includes/admin/header.php:26
+msgid "Documentation"
+msgstr ""
+
+#: includes/admin/dashboard.php:112
+msgid "Guides for every screen of the theme, from the first setup to the Site Builder."
+msgstr ""
+
+#: includes/admin/dashboard.php:114
+msgid "Read the guides"
+msgstr ""
+
+#: includes/admin/dashboard.php:118
+#: includes/admin/header.php:27
+msgid "Support"
+msgstr ""
+
+#: includes/admin/dashboard.php:119
+msgid "Write to us when something does not work as you expect."
+msgstr ""
+
+#: includes/admin/dashboard.php:121
+msgid "Get support"
+msgstr ""
+
+#: includes/admin/dashboard.php:125
+msgid "Community"
+msgstr ""
+
+#: includes/admin/dashboard.php:126
+msgid "Ask other people who build with DigiHold themes and plugins on Facebook."
+msgstr ""
+
+#: includes/admin/dashboard.php:128
+msgid "Join the group"
+msgstr ""
+
+#: includes/admin/header.php:16
+msgid "DigiFusion screens"
+msgstr ""
+
+#: includes/class-digifusion-breadcrumbs.php:55
+msgid "Home"
+msgstr ""
+
+#: includes/class-digifusion-breadcrumbs.php:57
+#: includes/class-digifusion-breadcrumbs.php:73
+#: includes/class-digifusion-breadcrumbs.php:82
+#: includes/class-digifusion-breadcrumbs.php:109
+#: includes/class-digifusion-breadcrumbs.php:285
+msgid "Breadcrumb"
+msgstr ""
+
+#: includes/class-digifusion-breadcrumbs.php:171
+#, php-format
+msgid "Search Results for: %s"
+msgstr ""
+
+#: includes/class-digifusion-breadcrumbs.php:176
+msgid "404 Not Found"
+msgstr ""
+
+#: includes/class-digifusion-dashboard.php:50
+msgid "You are not allowed to change these settings."
+msgstr ""
+
+#: includes/class-digifusion-dashboard.php:119
+msgid "Installing"
+msgstr ""
+
+#: includes/class-digifusion-dashboard.php:120
+msgid "Activating"
+msgstr ""
+
+#: includes/class-digifusion-dashboard.php:122
+msgid "Something went wrong. Reload the page and try again."
+msgstr ""
+
+#: includes/class-digifusion-dashboard.php:123
+msgid "You have changes to save"
+msgstr ""
+
+#: includes/class-digifusion-dashboard.php:136
+msgid "Dashboard"
+msgstr ""
+
+#: includes/class-digifusion-dashboard.php:138
+msgid "Customize"
+msgstr ""
+
+#: includes/class-digifusion-dashboard.php:150
+msgid "Write with AI"
+msgstr ""
+
+#: includes/class-digifusion-dashboard.php:154
+msgid "License"
+msgstr ""
+
+#: includes/class-digifusion-dashboard.php:246
+msgid "The page has expired. Reload it and try again."
+msgstr ""
+
+#: includes/class-digifusion-dashboard.php:249
+msgid "You are not allowed to do this."
+msgstr ""
+
+#: includes/class-digifusion-dashboard.php:253
+msgid "This plugin is not one the dashboard recommends."
+msgstr ""
+
+#: includes/class-digifusion-dashboard.php:281
+msgid "The plugin could not be installed."
+msgstr ""
+
+#. translators: %s: link to the reviews of DigiFusion on WordPress.org
+#: includes/class-digifusion-dashboard.php:366
+#, php-format
+msgid "Thank you for building with DigiFusion. A %s on WordPress.org helps other people find it."
+msgstr ""
+
+#: includes/class-digifusion-dashboard.php:367
+msgid "review"
+msgstr ""
+
+#: includes/class-digifusion-nav-walker.php:190
+msgid "Menu Toggle"
+msgstr ""
+
+#: includes/class-digifusion-page-metaboxes.php:62
+#: resources/js/admin/page-settings.js:148
+#: resources/js/admin/page-settings.js:152
+msgid "DigiFusion Settings"
+msgstr ""
+
+#: includes/class-digifusion-page-metaboxes.php:99
+#: resources/js/admin/page-settings.js:156
+msgid "Disable Elements"
+msgstr ""
+
+#: includes/class-digifusion-page-metaboxes.php:105
+#: resources/js/admin/page-settings.js:158
+msgid "Disable Header"
+msgstr ""
+
+#: includes/class-digifusion-page-metaboxes.php:114
+#: resources/js/admin/page-settings.js:167
+msgid "Disable Page Header"
+msgstr ""
+
+#: includes/class-digifusion-page-metaboxes.php:123
+#: resources/js/admin/page-settings.js:176
+msgid "Disable Footer"
+msgstr ""
+
+#: includes/class-digifusion-page-metaboxes.php:132
+#: resources/js/admin/page-settings.js:185
+msgid "Disable Container Spacing"
+msgstr ""
+
+#: includes/class-digifusion-page-metaboxes.php:148
+#: resources/js/admin/page-settings.js:197
+msgid "Header Settings"
+msgstr ""
+
+#: includes/class-digifusion-page-metaboxes.php:154
+#: includes/customizer/class-digifusion-customizer.php:143
+#: resources/js/admin/page-settings.js:199
+msgid "Header Type"
+msgstr ""
+
+#: includes/class-digifusion-page-metaboxes.php:157
+#: resources/js/admin/page-settings.js:202
+#: resources/js/customizer/customizer-controls.js:852
+#: resources/js/customizer/customizer-controls.js:863
+#: resources/js/customizer/customizer-controls.js:883
+#: resources/js/customizer/customizer-controls.js:910
+#: resources/js/customizer/customizer-controls.js:975
+#: resources/js/customizer/customizer-controls.js:1000
+#: resources/js/customizer/customizer-controls.js:1137
+#: resources/js/customizer/customizer-controls.js:1146
+msgid "Default"
+msgstr ""
+
+#: includes/class-digifusion-page-metaboxes.php:158
+#: includes/customizer/class-digifusion-customizer.php:147
+#: resources/js/admin/page-settings.js:203
+msgid "Minimal"
+msgstr ""
+
+#: includes/class-digifusion-page-metaboxes.php:159
+#: includes/customizer/class-digifusion-customizer.php:148
+#: resources/js/admin/page-settings.js:204
+msgid "Transparent"
+msgstr ""
+
+#: includes/class-digifusion-page-metaboxes.php:164
+#: resources/js/admin/page-settings.js:49
+#: resources/js/admin/page-settings.js:214
+msgid "Custom Logo"
+msgstr ""
+
+#: includes/class-digifusion-page-metaboxes.php:175
+#: includes/class-digifusion-page-metaboxes.php:343
+msgid "Change Logo"
+msgstr ""
+
+#: includes/class-digifusion-page-metaboxes.php:175
+#: includes/class-digifusion-page-metaboxes.php:342
+msgid "Upload Logo"
+msgstr ""
+
+#: includes/class-digifusion-page-metaboxes.php:178
+#: includes/class-digifusion-page-metaboxes.php:344
+#: resources/js/admin/page-settings.js:79
+msgid "Remove"
+msgstr ""
+
+#: includes/class-digifusion-page-metaboxes.php:185
+#: resources/js/admin/page-settings.js:225
+msgid "Menu Colors"
+msgstr ""
+
+#: includes/class-digifusion-page-metaboxes.php:189
+#: includes/customizer/class-digifusion-customizer.php:402
+#: includes/customizer/class-digifusion-customizer.php:475
+#: includes/customizer/class-digifusion-customizer.php:520
+#: resources/js/customizer/customizer-controls.js:1130
+msgid "Normal"
+msgstr ""
+
+#: includes/class-digifusion-page-metaboxes.php:193
+#: includes/customizer/class-digifusion-customizer.php:407
+#: includes/customizer/class-digifusion-customizer.php:480
+#: includes/customizer/class-digifusion-customizer.php:525
+msgid "Hover"
+msgstr ""
+
+#: includes/class-digifusion-page-metaboxes.php:197
+#: includes/customizer/class-digifusion-customizer.php:485
+msgid "Current"
+msgstr ""
+
+#: includes/class-digifusion-page-metaboxes.php:211
+#: resources/js/admin/page-settings.js:251
+msgid "Page Header Settings"
+msgstr ""
+
+#: includes/class-digifusion-page-metaboxes.php:217
+#: resources/js/admin/page-settings.js:253
+msgid "Custom Title"
+msgstr ""
+
+#: includes/class-digifusion-page-metaboxes.php:220
+#: resources/js/admin/page-settings.js:259
+msgid "Leave empty to use default page title."
+msgstr ""
+
+#: includes/class-digifusion-page-metaboxes.php:227
+#: resources/js/admin/page-settings.js:269
+msgid "Optional description to display below the title."
+msgstr ""
+
+#: includes/class-digifusion-page-metaboxes.php:340
+#: resources/js/admin/page-settings.js:89
+msgid "Select Logo"
+msgstr ""
+
+#: includes/class-digifusion-page-metaboxes.php:341
+msgid "Use This Logo"
+msgstr ""
+
+#: includes/class-digifusion-page-metaboxes.php:345
+msgid "Are you sure you want to remove this logo?"
+msgstr ""
+
+#: includes/class-digifusion-woocommerce.php:158
+msgid "WooCommerce"
+msgstr ""
+
+#: includes/class-digifusion-woocommerce.php:159
+msgid "Customize your WooCommerce store settings"
+msgstr ""
+
+#: includes/class-digifusion-woocommerce.php:169
+#: includes/class-digifusion-woocommerce.php:295
+msgid "Cart Icon"
+msgstr ""
+
+#: includes/class-digifusion-woocommerce.php:170
+msgid "Customize the cart icon in your header"
+msgstr ""
+
+#: includes/class-digifusion-woocommerce.php:190
+msgid "Enable Cart Icon"
+msgstr ""
+
+#: includes/class-digifusion-woocommerce.php:191
+msgid "Display cart icon in the header"
+msgstr ""
+
+#: includes/class-digifusion-woocommerce.php:212
+msgid "Enable Counter"
+msgstr ""
+
+#: includes/class-digifusion-woocommerce.php:213
+msgid "Show item count on cart icon"
+msgstr ""
+
+#: includes/class-digifusion-woocommerce.php:235
+msgid "Enable Price"
+msgstr ""
+
+#: includes/class-digifusion-woocommerce.php:236
+msgid "Show total price on cart icon"
+msgstr ""
+
+#: includes/class-digifusion-woocommerce.php:258
+msgid "Enable Mini Cart"
+msgstr ""
+
+#: includes/class-digifusion-woocommerce.php:259
+msgid "Show mini cart dropdown on cart icon hover/click"
+msgstr ""
+
+#: includes/class-digifusion-woocommerce.php:288
+msgid "Cart Icon Colors"
+msgstr ""
+
+#: includes/class-digifusion-woocommerce.php:300
+msgid "Counter Background"
+msgstr ""
+
+#: includes/class-digifusion-woocommerce.php:305
+msgid "Counter Text"
+msgstr ""
+
+#: includes/class-digifusion-woocommerce.php:310
+msgid "Price Text"
+msgstr ""
+
+#: includes/class-digifusion-woocommerce.php:454
+#: includes/class-digifusion-woocommerce.php:590
+msgid "Total:"
+msgstr ""
+
+#: includes/class-digifusion-woocommerce.php:455
+#: includes/class-digifusion-woocommerce.php:596
+msgid "View Cart"
+msgstr ""
+
+#: includes/class-digifusion-woocommerce.php:456
+#: includes/class-digifusion-woocommerce.php:599
+msgid "Checkout"
+msgstr ""
+
+#: includes/class-digifusion-woocommerce.php:457
+#: includes/class-digifusion-woocommerce.php:604
+msgid "Your cart is currently empty."
+msgstr ""
+
+#: includes/class-digifusion-woocommerce.php:458
+#: includes/class-digifusion-woocommerce.php:573
+msgid "Quantity"
+msgstr ""
+
+#: includes/class-digifusion-woocommerce.php:459
+#: includes/class-digifusion-woocommerce.php:579
+msgid "Remove this item"
+msgstr ""
+
+#: includes/class-digifusion-woocommerce.php:497
+#, php-format
+msgid "View cart (%d items)"
+msgstr ""
+
+#: includes/class-digifusion-woocommerce.php:517
+msgid "Shopping Cart"
+msgstr ""
+
+#: includes/class-digifusion-woocommerce.php:721
+#: includes/class-digifusion-woocommerce.php:789
+msgid "Security check failed"
+msgstr ""
+
+#: includes/class-digifusion-woocommerce.php:736
+#: includes/class-digifusion-woocommerce.php:747
+#: includes/class-digifusion-woocommerce.php:803
+msgid "Invalid cart item"
+msgstr ""
+
+#: includes/class-digifusion-woocommerce.php:741
+#: includes/class-digifusion-woocommerce.php:808
+msgid "Cart not available"
+msgstr ""
+
+#: includes/class-digifusion-woocommerce.php:761
+msgid "This quantity is not available."
+msgstr ""
+
+#: includes/class-digifusion-woocommerce.php:777
+msgid "Cart updated"
+msgstr ""
+
+#: includes/class-digifusion-woocommerce.php:820
+msgid "Item removed from cart"
+msgstr ""
+
+#: includes/customizer/class-digifusion-customizer.php:123
+msgid "General"
+msgstr ""
+
+#: includes/customizer/class-digifusion-customizer.php:124
+msgid "Customize general theme settings"
+msgstr ""
+
+#: includes/customizer/class-digifusion-customizer.php:170
+msgid "Enable Schema Markup"
+msgstr ""
+
+#: includes/customizer/class-digifusion-customizer.php:171
+msgid "Add structured data to improve SEO and search engine understanding"
+msgstr ""
+
+#: includes/customizer/class-digifusion-customizer.php:192
+msgid "Enable Page Header"
+msgstr ""
+
+#: includes/customizer/class-digifusion-customizer.php:193
+msgid "Show page header with title and breadcrumbs on pages and posts"
+msgstr ""
+
+#: includes/customizer/class-digifusion-customizer.php:212
+msgid "Colors"
+msgstr ""
+
+#: includes/customizer/class-digifusion-customizer.php:231
+msgid "Global Colors"
+msgstr ""
+
+#: includes/customizer/class-digifusion-customizer.php:237
+msgid "Primary"
+msgstr ""
+
+#: includes/customizer/class-digifusion-customizer.php:242
+msgid "Secondary"
+msgstr ""
+
+#: includes/customizer/class-digifusion-customizer.php:247
+msgid "Dark"
+msgstr ""
+
+#: includes/customizer/class-digifusion-customizer.php:252
+msgid "Neutral"
+msgstr ""
+
+#: includes/customizer/class-digifusion-customizer.php:257
+msgid "Dark Gray"
+msgstr ""
+
+#: includes/customizer/class-digifusion-customizer.php:262
+msgid "Gray"
+msgstr ""
+
+#: includes/customizer/class-digifusion-customizer.php:267
+msgid "Green"
+msgstr ""
+
+#: includes/customizer/class-digifusion-customizer.php:272
+msgid "Red"
+msgstr ""
+
+#: includes/customizer/class-digifusion-customizer.php:301
+#: includes/customizer/class-digifusion-customizer.php:727
+msgid "Body"
+msgstr ""
+
+#: includes/customizer/class-digifusion-customizer.php:307
+#: includes/customizer/class-digifusion-customizer.php:353
+#: includes/customizer/class-digifusion-customizer.php:440
+#: includes/customizer/class-digifusion-customizer.php:618
+msgid "Background Color"
+msgstr ""
+
+#: includes/customizer/class-digifusion-customizer.php:312
+#: includes/customizer/class-digifusion-customizer.php:623
+msgid "Headings Color"
+msgstr ""
+
+#: includes/customizer/class-digifusion-customizer.php:317
+#: includes/customizer/class-digifusion-customizer.php:363
+#: includes/customizer/class-digifusion-customizer.php:628
+msgid "Text Color"
+msgstr ""
+
+#: includes/customizer/class-digifusion-customizer.php:347
+msgid "Buttons"
+msgstr ""
+
+#: includes/customizer/class-digifusion-customizer.php:358
+msgid "Hover Background"
+msgstr ""
+
+#: includes/customizer/class-digifusion-customizer.php:368
+msgid "Hover Text Color"
+msgstr ""
+
+#: includes/customizer/class-digifusion-customizer.php:396
+msgid "Links"
+msgstr ""
+
+#: includes/customizer/class-digifusion-customizer.php:434
+msgid "Header"
+msgstr ""
+
+#: includes/customizer/class-digifusion-customizer.php:469
+#: includes/customizer/class-digifusion-customizer.php:1056
+msgid "Menu"
+msgstr ""
+
+#: includes/customizer/class-digifusion-customizer.php:514
+msgid "Mobile Icon"
+msgstr ""
+
+#: includes/customizer/class-digifusion-customizer.php:560
+msgid "Mobile Submenu"
+msgstr ""
+
+#: includes/customizer/class-digifusion-customizer.php:566
+msgid "Background"
+msgstr ""
+
+#: includes/customizer/class-digifusion-customizer.php:571
+#: includes/customizer/class-digifusion-customizer.php:633
+msgid "Links Color"
+msgstr ""
+
+#: includes/customizer/class-digifusion-customizer.php:576
+msgid "Hover Links Color"
+msgstr ""
+
+#: includes/customizer/class-digifusion-customizer.php:581
+msgid "Active Links Color"
+msgstr ""
+
+#: includes/customizer/class-digifusion-customizer.php:612
+#: includes/customizer/class-digifusion-customizer.php:1103
+msgid "Footer"
+msgstr ""
+
+#: includes/customizer/class-digifusion-customizer.php:638
+msgid "Hover Links"
+msgstr ""
+
+#: includes/customizer/class-digifusion-customizer.php:659
+msgid "Typography"
+msgstr ""
+
+#: includes/customizer/class-digifusion-customizer.php:660
+msgid "Customize typography settings for your website"
+msgstr ""
+
+#: includes/customizer/class-digifusion-customizer.php:679
+msgid "Download Google Fonts Locally"
+msgstr ""
+
+#: includes/customizer/class-digifusion-customizer.php:680
+msgid "Download and host Google Fonts locally for better performance and privacy"
+msgstr ""
+
+#: includes/customizer/class-digifusion-customizer.php:774
+msgid "Headings 1"
+msgstr ""
+
+#: includes/customizer/class-digifusion-customizer.php:821
+msgid "Headings 2"
+msgstr ""
+
+#: includes/customizer/class-digifusion-customizer.php:868
+msgid "Headings 3"
+msgstr ""
+
+#: includes/customizer/class-digifusion-customizer.php:915
+msgid "Headings 4"
+msgstr ""
+
+#: includes/customizer/class-digifusion-customizer.php:962
+msgid "Headings 5"
+msgstr ""
+
+#: includes/customizer/class-digifusion-customizer.php:1009
+msgid "Headings 6"
+msgstr ""
+
+#: search.php:36
+msgid "No results found."
+msgstr ""
+
+#: searchform.php:16
+msgctxt "label"
+msgid "Search for:"
+msgstr ""
+
+#: searchform.php:17
+#: searchform.php:19
+msgid "Search"
+msgstr ""
+
+#: searchform.php:17
+msgid "Search for:"
+msgstr ""
+
+#. translators: %s: Author link
+#: single.php:48
+#, php-format
+msgid "By: %s"
+msgstr ""
+
+#: single.php:71
+msgid "Share on"
+msgstr ""
+
+#: single.php:81
+msgid "Share on LinkedIn"
+msgstr ""
+
+#: single.php:89
+msgid "Share on Facebook"
+msgstr ""
+
+#: single.php:127
+msgid "Pages:"
+msgstr ""
+
+#: single.php:131
+msgid "Page"
+msgstr ""
+
+#. translators: %s: Author name
+#: single.php:160
+#, php-format
+msgid "%s's avatar"
+msgstr ""
+
+#: single.php:193
+msgid "Author's LinkedIn Profile"
+msgstr ""
+
+#: single.php:204
+msgid "Author's Facebook Profile"
+msgstr ""
+
+#: single.php:215
+msgid "Author's YouTube Channel"
+msgstr ""
+
+#: single.php:226
+msgid "Author's Twitter Profile"
+msgstr ""
+
+#: single.php:275
+msgid "Similar Articles"
+msgstr ""
+
+#: single.php:312
+#: template-parts/content-archive.php:84
+#: template-parts/content.php:84
+msgid "0 Comments"
+msgstr ""
+
+#: single.php:312
+#: template-parts/content-archive.php:84
+#: template-parts/content.php:84
+msgid "1 Comment"
+msgstr ""
+
+#: single.php:312
+#: template-parts/content-archive.php:84
+#: template-parts/content.php:84
+msgid "% Comments"
+msgstr ""
+
+#: template-parts/content-archive.php:125
+msgid "Categories:"
+msgstr ""
+
+#: template-parts/content-archive.php:161
+#: template-parts/content.php:113
+msgid "Read More"
+msgstr ""
+
+#: template-parts/content-none.php:35
+msgid "Sorry, but nothing matched your search terms. Please try again with some different keywords."
+msgstr ""
+
+#. translators: %1$s: link to new post page
+#: template-parts/content-none.php:48
+#, php-format
+msgid "Ready to publish your first post? <a href=\"%1$s\">Get started here</a>."
+msgstr ""
+
+#: template-parts/content-none.php:62
+msgid "It seems we can&rsquo;t find what you&rsquo;re looking for. Perhaps searching can help."
+msgstr ""
+
+#: template-parts/page-header.php:65
+#: template-parts/page-header.php:70
+#: template-parts/page-header.php:73
+msgid "Shop"
+msgstr ""
+
+#. translators: %s: words the visitor searched for.
+#: template-parts/page-header.php:81
+#, php-format
+msgid "Results for: %s"
+msgstr ""
+
+#: template-parts/page-header.php:83
+msgid "404 Error"
+msgstr ""
+
+#: template-parts/page-header.php:98
+msgid "Blog"
+msgstr ""
+
+#: woocommerce/checkout/form-coupon.php:35
+msgid "Have a coupon?"
+msgstr ""
+
+#: woocommerce/checkout/form-coupon.php:35
+msgid "Enter your coupon code"
+msgstr ""
+
+#: woocommerce/checkout/form-coupon.php:35
+msgid "Click here to enter your code"
+msgstr ""
+
+#: woocommerce/checkout/form-coupon.php:40
+msgid "Coupon:"
+msgstr ""
+
+#: woocommerce/checkout/form-coupon.php:41
+msgid "Coupon code"
+msgstr ""
+
+#: woocommerce/checkout/form-coupon.php:42
+msgid "Apply coupon"
+msgstr ""
+
+#: resources/js/admin/page-settings.js:71
+msgid "Change"
+msgstr ""
+
+#: resources/js/admin/page-settings.js:232
+msgid "Normal Color"
+msgstr ""
+
+#: resources/js/admin/page-settings.js:237
+msgid "Hover Color"
+msgstr ""
+
+#: resources/js/admin/page-settings.js:242
+msgid "Current Color"
+msgstr ""
+
+#: resources/js/customizer/customizer-controls.js:642
+#: resources/js/customizer/customizer-controls.js:644
+msgid "Select color"
+msgstr ""
+
+#: resources/js/customizer/customizer-controls.js:653
+msgid "Reset to default"
+msgstr ""
+
+#: resources/js/customizer/customizer-controls.js:853
+#: resources/js/customizer/customizer-controls.js:884
+msgid "System UI"
+msgstr ""
+
+#: resources/js/customizer/customizer-controls.js:854
+#: resources/js/customizer/customizer-controls.js:885
+msgid "Arial"
+msgstr ""
+
+#: resources/js/customizer/customizer-controls.js:855
+#: resources/js/customizer/customizer-controls.js:886
+msgid "Helvetica"
+msgstr ""
+
+#: resources/js/customizer/customizer-controls.js:856
+#: resources/js/customizer/customizer-controls.js:887
+msgid "Times New Roman"
+msgstr ""
+
+#: resources/js/customizer/customizer-controls.js:857
+#: resources/js/customizer/customizer-controls.js:888
+msgid "Georgia"
+msgstr ""
+
+#: resources/js/customizer/customizer-controls.js:858
+#: resources/js/customizer/customizer-controls.js:889
+msgid "Courier New"
+msgstr ""
+
+#: resources/js/customizer/customizer-controls.js:1131
+msgid "Italic"
+msgstr ""
+
+#: resources/js/customizer/customizer-controls.js:1132
+msgid "Oblique"
+msgstr ""
+
+#: resources/js/customizer/customizer-controls.js:1138
+#: resources/js/customizer/customizer-controls.js:1147
+msgid "None"
+msgstr ""
+
+#: resources/js/customizer/customizer-controls.js:1139
+msgid "Capitalize"
+msgstr ""
+
+#: resources/js/customizer/customizer-controls.js:1140
+msgid "Uppercase"
+msgstr ""
+
+#: resources/js/customizer/customizer-controls.js:1141
+msgid "Lowercase"
+msgstr ""
+
+#: resources/js/customizer/customizer-controls.js:1148
+msgid "Underline"
+msgstr ""
+
+#: resources/js/customizer/customizer-controls.js:1149
+msgid "Overline"
+msgstr ""
+
+#: resources/js/customizer/customizer-controls.js:1150
+msgid "Line Through"
+msgstr ""
+
+#: resources/js/customizer/customizer-controls.js:1184
+msgid "Edit Typography"
+msgstr ""
+
+#: resources/js/customizer/customizer-controls.js:1195
+msgid "Font Family"
+msgstr ""
+
+#: resources/js/customizer/customizer-controls.js:1210
+msgid "Font Size"
+msgstr ""
+
+#: resources/js/customizer/customizer-controls.js:1215
+#: resources/js/customizer/customizer-controls.js:1320
+#: resources/js/customizer/customizer-controls.js:1377
+msgid "Switch device view"
+msgstr ""
+
+#: resources/js/customizer/customizer-controls.js:1226
+#: resources/js/customizer/customizer-controls.js:1331
+#: resources/js/customizer/customizer-controls.js:1388
+msgid "Reset"
+msgstr ""
+
+#: resources/js/customizer/customizer-controls.js:1235
+#: resources/js/customizer/customizer-controls.js:1340
+#: resources/js/customizer/customizer-controls.js:1397
+msgid "Select Units"
+msgstr ""
+
+#: resources/js/customizer/customizer-controls.js:1264
+msgid "Font Weight"
+msgstr ""
+
+#: resources/js/customizer/customizer-controls.js:1276
+msgid "Font Style"
+msgstr ""
+
+#: resources/js/customizer/customizer-controls.js:1288
+msgid "Text Transform"
+msgstr ""
+
+#: resources/js/customizer/customizer-controls.js:1300
+msgid "Text Decoration"
+msgstr ""
+
+#: resources/js/customizer/customizer-controls.js:1315
+msgid "Line Height"
+msgstr ""
+
+#: resources/js/customizer/customizer-controls.js:1372
+msgid "Letter Spacing"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Primary"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Secondary"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Dark"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Neutral"
+msgstr ""
