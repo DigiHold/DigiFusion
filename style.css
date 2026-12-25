@@ -3,13 +3,13 @@ Theme Name: DigiFusion
 Theme URI: https://digihold.me/wordpress-classic-theme/
 Author: DigiHold 
 Author URI: https://digihold.me
-Description: DigiFusion is the ultimate WordPress theme for those who demand both speed and flexibility. Engineered with performance at its core, this ultra-lightweight theme delivers exceptional loading speeds while offering powerful customization tools that adapt to any vision. Whether you're launching a professional business website, showcasing a creative portfolio, building an online store, or starting a personal blog, DigiFusion provides the perfect foundation. Its innovative builder system and advanced block support give you complete creative control without compromising on performance. DigiFusion stands out with its unique combination of speed optimization and design flexibility. DigiFusion maintains lightning-fast performance while providing enterprise-level customization capabilities. The theme is built with modern web standards and follows best practices for SEO, accessibility, and user experience.
-Version: 1.2.0
+Description: DigiFusion is a classic WordPress theme, set up in the customizer with your menus and your widgets. You choose the colors, the typography and the layout of your site with a live preview, and you write your pages in the block editor. It includes breadcrumbs, schema markup and settings for each page, and it has styles for WooCommerce and DigiCommerce shops.
+Version: 1.3.0
 License: GNU GPL version 2
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 Text Domain: digifusion
 Domain Path: /languages
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
 Tags: custom-header, custom-background, custom-menu, featured-images, threaded-comments, translation-ready, blog, e-commerce, portfolio, one-column, two-columns, left-sidebar, right-sidebar, custom-colors, custom-logo, editor-style, full-width-template, block-styles, wide-blocks
 

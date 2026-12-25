@@ -13,7 +13,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 
 // Define theme version
 if ( ! defined( 'DIGIFUSION_VERSION' ) ) {
-	define( 'DIGIFUSION_VERSION', '1.2.0' );
+	define( 'DIGIFUSION_VERSION', '1.3.0' );
 }
 
 // Define theme directory path

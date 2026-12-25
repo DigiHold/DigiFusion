@@ -1,7 +1,7 @@
 # DigiFusion 1.2.0, es_ES
 msgid ""
 msgstr ""
-"Project-Id-Version: DigiFusion 1.2.0\n"
+"Project-Id-Version: DigiFusion 1.3.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/theme/digifusion\n"
 "POT-Creation-Date: 2026-12-25T14:21:24+00:00\n"
 "PO-Revision-Date: 2026-12-25T14:40:53+00:00\n"
@@ -26,8 +26,8 @@ msgstr "https://digihold.me/wordpress-classic-theme/"
 
 #. Description of the theme
 #: style.css
-msgid "DigiFusion is the ultimate WordPress theme for those who demand both speed and flexibility. Engineered with performance at its core, this ultra-lightweight theme delivers exceptional loading speeds while offering powerful customization tools that adapt to any vision. Whether you're launching a professional business website, showcasing a creative portfolio, building an online store, or starting a personal blog, DigiFusion provides the perfect foundation. Its innovative builder system and advanced block support give you complete creative control without compromising on performance. DigiFusion stands out with its unique combination of speed optimization and design flexibility. DigiFusion maintains lightning-fast performance while providing enterprise-level customization capabilities. The theme is built with modern web standards and follows best practices for SEO, accessibility, and user experience."
-msgstr "DigiFusion es el tema de WordPress definitivo para quienes exigen velocidad y flexibilidad a la vez. Diseñado con el rendimiento como eje, este tema ultraligero ofrece tiempos de carga excepcionales y potentes herramientas de personalización que se adaptan a cualquier idea. Tanto si vas a lanzar el sitio web profesional de una empresa, mostrar un porfolio creativo, montar una tienda online o empezar un blog personal, DigiFusion te ofrece la base perfecta. Su innovador sistema de maquetación y su compatibilidad avanzada con bloques te dan un control creativo total sin sacrificar el rendimiento. DigiFusion destaca por su combinación única de optimización de la velocidad y flexibilidad de diseño. DigiFusion mantiene un rendimiento rapidísimo y ofrece a la vez una capacidad de personalización de nivel empresarial. El tema está creado con estándares web modernos y sigue las buenas prácticas de SEO, accesibilidad y experiencia de usuario."
+msgid "DigiFusion is a classic WordPress theme, set up in the customizer with your menus and your widgets. You choose the colors, the typography and the layout of your site with a live preview, and you write your pages in the block editor. It includes breadcrumbs, schema markup and settings for each page, and it has styles for WooCommerce and DigiCommerce shops."
+msgstr "DigiFusion es un tema clásico de WordPress que se configura en el personalizador con tus menús y tus widgets. Eliges los colores, la tipografía y la estructura de tu sitio con una vista previa en directo, y escribes tus páginas en el editor de bloques. Incluye migas de pan, datos estructurados y ajustes para cada página, y tiene estilos para las tiendas de WooCommerce y DigiCommerce."
 
 #. Author of the theme
 #: style.css

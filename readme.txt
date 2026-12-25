@@ -3,20 +3,29 @@
 Contributors: digihold
 Tags: custom-header, custom-background, custom-menu, featured-images, threaded-comments, translation-ready, blog, e-commerce, entertainment, portfolio, one-column, two-columns, left-sidebar, right-sidebar, custom-colors, custom-logo, editor-style, rtl-language-support, full-width-template, theme-options, block-styles, wide-blocks
 Requires at least: 6.0
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.2.0
+Stable tag: 1.3.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-DigiFusion is a cutting-edge WordPress theme that combines blazing-fast performance with unlimited customization possibilities for modern websites.
+DigiFusion is a classic WordPress theme, set up in the customizer with your menus and your widgets.
 
 == Description ==
 
-DigiFusion is the ultimate WordPress theme for those who demand both speed and flexibility. Engineered with performance at its core, this ultra-lightweight theme delivers exceptional loading speeds while offering powerful customization tools that adapt to any vision.
-Whether you're launching a professional business website, showcasing a creative portfolio, building an online store, or starting a personal blog, DigiFusion provides the perfect foundation. Its innovative builder system and advanced block support give you complete creative control without compromising on performance.
-DigiFusion stands out with its unique combination of speed optimization and design flexibility. DigiFusion maintains lightning-fast performance while providing enterprise-level customization capabilities. The theme is built with modern web standards and follows best practices for SEO, accessibility, and user experience.
+DigiFusion is a classic WordPress theme for site owners who like the customizer and their widgets. You choose the colors, the typography and the layout of your site with a live preview, and you write your pages in the block editor.
 
+The [DigiFusion page](https://digihold.me/wordpress-classic-theme/?utm_source=wordpress.org&utm_medium=free%20plugin%20listing&utm_campaign=digifusion) shows the theme in pictures and compares the free version with Pro in a table.
+
+DigiFusion comes with:
+
+* Customizer settings for the header, the colors, the typography and the layout.
+* Settings for each page in the block editor.
+* Breadcrumbs, and schema markup that describes your pages to search engines.
+* Styles for WooCommerce and DigiCommerce shops, with a mini cart for WooCommerce.
+* Translations into French, German, Spanish and Italian.
+
+DigiFusion Pro is a plugin that adds a site builder for headers, footers and templates, and an AI writer. It comes with [DigiBundle](https://digihold.me/pricing/?utm_source=wordpress.org&utm_medium=free%20plugin%20listing&utm_campaign=digifusion), one license for the Pro version of all 14 Digi products, 12 plugins and 2 themes.
 
 == Installation ==
 
@@ -39,7 +48,7 @@ All images and resources used in this theme are either created by the theme auth
 
 == Theme Support ==
 
-For theme support and documentation, please visit: https://digihold.me/support/
+For theme support and documentation, please visit: https://digihold.me/docs/digifusion/
 
 == Copyright ==
 
@@ -60,16 +69,16 @@ GNU General Public License for more details.
 
 = Does this theme support the full site editor? =
 
-While DigiFusion is not a block theme, its pro version includes powerful builder features and extensive block support to provide similar flexibility.
+No, DigiFusion is a classic theme, so you set it up in the customizer. DigiFusion Pro adds a site builder for your headers, your footers and your templates.
 
 = Is this theme compatible with page builders? =
 
-Yes, DigiFusion works with popular page builders and includes its own site builder system in its pro version.
+Yes, DigiFusion works with page builders, and DigiFusion Pro has its own site builder.
 
 = Does the theme support WooCommerce? =
 
-Yes, DigiFusion is fully compatible with WooCommerce.
+Yes, DigiFusion is compatible with WooCommerce and has its own styles for the shop.
 
 = Is the theme translation ready? =
 
-Yes, DigiFusion is fully translation ready and can be translated into any language.
+Yes, DigiFusion is translated into French, German, Spanish and Italian, and you can translate it into any other language.
