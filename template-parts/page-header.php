@@ -77,8 +77,8 @@ if ( ! function_exists( 'digifusion_page_header' ) || ! digifusion_page_header()
 							echo wp_kses_post( $custom_title );
 						} else {
 							if ( is_search() ) {
-								esc_html_e( 'Results for : ', 'digifusion' );
-								echo get_search_query();
+								/* translators: %s: words the visitor searched for. */
+								printf( esc_html__( 'Results for: %s', 'digifusion' ), get_search_query() );
 							} else if ( is_404() ) {
 								esc_html_e( '404 Error', 'digifusion' );
 							} else if ( is_author() ) {

@@ -30,6 +30,9 @@ if ( ! defined( 'DIGIFUSION_URI' ) ) {
  * Theme setup.
  */
 function digifusion_setup() {
+	// Translations shipped with the theme, until the ones of WordPress.org are installed.
+	load_theme_textdomain( 'digifusion', get_template_directory() . '/languages' );
+
 	// Add default posts and comments RSS feed links to head.
 	add_theme_support( 'automatic-feed-links' );
 

@@ -266,6 +266,7 @@ class DigiFusion_Page_Settings {
 			wp_get_theme()->get( 'Version' ),
 			true
 		);
+		wp_set_script_translations( 'digifusion-page-settings', 'digifusion', get_template_directory() . '/languages' );
 
 		wp_localize_script(
 			'digifusion-page-settings',

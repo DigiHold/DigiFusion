@@ -1352,6 +1352,7 @@ class DigiFusion_Customizer {
 			DIGIFUSION_VERSION,
 			true
 		);
+		wp_set_script_translations( 'digifusion-customizer-controls', 'digifusion', get_template_directory() . '/languages' );
 
 		// Enqueue the control styles.
 		wp_enqueue_style(
