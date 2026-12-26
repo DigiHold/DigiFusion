@@ -307,8 +307,8 @@ msgid "For sites that want to build their own header, footer and shop pages."
 msgstr "Für Websites mit selbst gebauten Headern, Footern und Shop-Seiten."
 
 #: includes/admin/dashboard.php:100
-msgid "In DigiBundle with 8 other Pro products, from $129 a year, with a full refund within 30 days."
-msgstr "Im DigiBundle mit 8 weiteren Pro-Produkten, ab 129 $ pro Jahr, mit voller Erstattung innerhalb von 30 Tagen."
+msgid "In DigiBundle with 13 other Pro products, from $129 a year, with a full refund within 30 days."
+msgstr "Im DigiBundle mit 13 weiteren Pro-Produkten, ab 129 $ pro Jahr, mit voller Erstattung innerhalb von 30 Tagen."
 
 #: includes/admin/dashboard.php:101 includes/customizer/class-digifusion-customizer.php:103
 msgid "See DigiBundle"

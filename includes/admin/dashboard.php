@@ -97,7 +97,7 @@ $config  = $dashboard->get_plugins();
 			<aside class="digifusion-upgrade" aria-label="<?php esc_attr_e( 'DigiFusion Pro', 'digifusion' ); ?>">
 				<p class="digifusion-upgrade-title"><?php esc_html_e( 'DigiFusion Pro', 'digifusion' ); ?></p>
 				<p><?php esc_html_e( 'For sites that want to build their own header, footer and shop pages.', 'digifusion' ); ?></p>
-				<p class="digifusion-upgrade-price"><?php esc_html_e( 'In DigiBundle with 8 other Pro products, from $129 a year, with a full refund within 30 days.', 'digifusion' ); ?></p>
+				<p class="digifusion-upgrade-price"><?php esc_html_e( 'In DigiBundle with 13 other Pro products, from $129 a year, with a full refund within 30 days.', 'digifusion' ); ?></p>
 				<a class="digifusion-button" href="https://digihold.me/pricing/?utm_source=digifusion&amp;utm_medium=dashboard" target="_blank" rel="noopener noreferrer"><?php esc_html_e( 'See DigiBundle', 'digifusion' ); ?></a>
 				<a class="digifusion-upgrade-hide" href="<?php echo esc_url( wp_nonce_url( admin_url( 'admin-post.php?action=digifusion_hide_upgrade' ), 'digifusion_hide_upgrade' ) ); ?>"><?php esc_html_e( 'Hide this box', 'digifusion' ); ?></a>
 			</aside>

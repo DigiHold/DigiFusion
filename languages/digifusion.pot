@@ -325,7 +325,7 @@ msgid "For sites that want to build their own header, footer and shop pages."
 msgstr ""
 
 #: includes/admin/dashboard.php:100
-msgid "In DigiBundle with 8 other Pro products, from $129 a year, with a full refund within 30 days."
+msgid "In DigiBundle with 13 other Pro products, from $129 a year, with a full refund within 30 days."
 msgstr ""
 
 #: includes/admin/dashboard.php:101
