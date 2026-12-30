@@ -25,7 +25,7 @@ DigiFusion comes with:
 * Styles for WooCommerce and DigiCommerce shops, with a mini cart for WooCommerce.
 * Translations into French, German, Spanish and Italian.
 
-DigiFusion Pro is a plugin that adds a site builder for headers, footers and templates, and an AI writer. It comes with [DigiBundle](https://digihold.me/pricing/?utm_source=wordpress.org&utm_medium=free%20plugin%20listing&utm_campaign=digifusion), one license for the Pro version of all 16 Digi products, 14 plugins and 2 themes.
+DigiFusion Pro is a plugin that adds a site builder for headers, footers and templates, and an AI writer. It comes with [DigiBundle](https://digihold.me/pricing/?utm_source=wordpress.org&utm_medium=free%20plugin%20listing&utm_campaign=digifusion), one license for the Pro version of all 17 Digi products, 15 plugins and 2 themes.
 
 == Installation ==
 
