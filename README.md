@@ -74,11 +74,11 @@ Upgrade to **DigiFusion Pro** to unlock powerful premium features:
 -   **Priority Support** - Dedicated premium support
 -   **Regular Updates** - Early access to new features
 
-[Learn more about DigiFusion Pro](https://digifusion.me/)
+[Learn more about DigiFusion Pro](https://digihold.me/wordpress-classic-theme/)
 
 ## Documentation
 
-For comprehensive documentation and tutorials, visit: [https://docs.digifusion.me/](https://docs.digifusion.me/)
+For comprehensive documentation and tutorials, visit: [https://digihold.me/docs/digifusion/](https://digihold.me/docs/digifusion/)
 
 ## Contributing
 
@@ -131,7 +131,7 @@ You should have received a copy of the GNU General Public License along with thi
 
 Need help? Here's how to get support:
 
--   **Documentation**: [https://docs.digifusion.me/](https://docs.digifusion.me/)
+-   **Documentation**: [https://digihold.me/docs/digifusion/](https://digihold.me/docs/digifusion/)
 -   **Issues**: Please report bugs on the [GitHub Issues page](../../issues)
 -   **Community**: Join discussions in the [Discussions tab](../../discussions)
 -   **WordPress.org**: [Community Support Forum](https://wordpress.org/support/theme/digifusion)
