@@ -27,6 +27,21 @@ if ( ! defined( 'DIGIFUSION_URI' ) ) {
 }
 
 /**
+ * Gives the texts that the language pack of WordPress.org doesn't have yet. WordPress loads the pack in place of the
+ * file shipped with the theme, so a text newer than the pack would show in English.
+ */
+function digifusion_complete_language_pack() {
+	$locale = determine_locale();
+	$pack   = WP_LANG_DIR . '/themes/digifusion-' . $locale . '.mo';
+	if ( is_readable( $pack ) ) {
+		load_textdomain( 'digifusion', $pack );
+		load_textdomain( 'digifusion', get_template_directory() . '/languages/' . $locale . '.mo' );
+	}
+}
+add_action( 'init', 'digifusion_complete_language_pack', 0 );
+add_action( 'change_locale', 'digifusion_complete_language_pack', 0 );
+
+/**
  * Theme setup.
  */
 function digifusion_setup() {
