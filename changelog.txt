@@ -1,5 +1,8 @@
 *** DigiFusion Changelog ***
 
+v1.3.1
+- Fixed: On a Spanish site, the newest texts of DigiFusion stayed in English, because the language pack of WordPress.org doesn't have them yet. They now show in Spanish, and the same goes for every language whose pack is behind.
+
 v1.3.0
 - Added: DigiFusion is translated into French, German, Spanish and Italian, comment counts and search results included.
 - Added: Without DigiFusion Pro, the DigiFusion screen shows a box about DigiBundle that each admin can hide, and one Pro option appears locked with a link to it.
